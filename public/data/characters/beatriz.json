@@ -1,0 +1,158 @@
+
+{
+  "id": "char_005",
+  "name": "Beatriz Nogueira",
+  "nickname": "Bia",
+  "age": 19,
+
+  "identity": {
+    "course": "Jornalismo",
+    "university": "USP",
+    "archetype": "A Investigadora",
+    "role": "Pistas / Informação",
+    "quote": "Se todo mundo está escondendo alguma coisa, alguém precisa fazer as perguntas certas.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Beatriz.png"
+  },
+
+  "appearance": {
+    "height": "1,65 m",
+    "body": "Corpo magro, com aparência bastante natural.",
+    "hair": "Castanhos-claros, longos, normalmente presos em um coque improvisado ou rabo de cavalo quando está ocupada.",
+    "eyes": "Castanhos, muito atentos e curiosos.",
+    "skin": "Clara.",
+    "details": "Possui sardas discretas espalhadas pelo nariz e pelas bochechas.",
+    "clothing": "Jeans, camisetas, jaquetas, tênis e pequenas bolsas onde costuma carregar celular, câmera e bloco de anotações."
+  },
+
+  "personality": {
+    "summary": "Curiosa, inteligente e insistente. Bia quer entender tudo o que acontece ao seu redor, principalmente aquilo que as pessoas tentam esconder. Costuma fotografar lugares, registrar momentos e guardar informações. Como estudante de Jornalismo, acredita que toda história possui algo além daquilo que é contado. Seu maior problema é não saber quando parar de procurar respostas.",
+    "traits": [
+      "Curiosa",
+      "Investigativa",
+      "Inteligente",
+      "Observadora",
+      "Insistente"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 1,
+      "justification": "Possuem uma boa relação. Bia confia na organização e responsabilidade de Gabriel."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 1,
+      "justification": "Mantêm uma boa convivência dentro do grupo."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 2,
+      "justification": "Existe um interesse romântico mútuo. Os dois passam bastante tempo conversando e se aproximaram por interesses em comum."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 2,
+      "justification": "Rafael possui um instinto protetor com Bia. Apesar de ela reclamar quando ele exagera nos cuidados, os dois confiam um no outro."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -1,
+      "justification": "Bia desconfia de Caio por perceber mudanças de comportamento e atitudes que nem sempre parecem sinceras."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 3,
+      "justification": "São melhores amigas. Apesar das diferenças de personalidade, possuem uma amizade muito próxima e compartilham diversos momentos."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 1,
+      "justification": "André tem uma queda por Bia, mas isso não significa que o interesse seja correspondido."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 2,
+      "justification": "Possuem uma amizade próxima dentro do grupo."
+    }
+  ],
+
+  "attributes": {
+    "for": 0,
+    "car": 2,
+    "agi": 2,
+    "vig": 1,
+    "int": 3,
+    "san": 0,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 5,
+      "maximum": 5
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Olho Jornalístico",
+    "description": "Bia está acostumada a observar detalhes e procurar informações que outras pessoas deixam passar.",
+    "effect": "Ao investigar um local, Bia pode encontrar uma pista adicional que normalmente passaria despercebida."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Jornalismo",
+      "description": "+1 em testes de Intelecto envolvendo investigação, pesquisa, documentos ou informações."
+    },
+    {
+      "name": "Registro",
+      "description": "Ao fotografar ou registrar uma cena importante, pode guardar uma evidência para ser analisada posteriormente."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação, fotografias, vídeos e registros.",
+      "spaces": 1
+    },
+    {
+      "name": "Câmera compacta",
+      "description": "Pequena câmera utilizada em trabalhos e registros pessoais.",
+      "spaces": 1
+    },
+    {
+      "name": "Power bank",
+      "description": "Carregado antes da viagem para manter os aparelhos funcionando.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Beatriz Nogueira, conhecida como Bia, tem 19 anos e cursa Jornalismo na USP desde 2025. Cresceu em São Paulo fazendo perguntas que muitas vezes deixavam os adultos desconcertados. Sempre observou conversas, mudanças de comportamento e detalhes que outras pessoas ignoravam. Sua curiosidade nunca foi apenas vontade de saber: ela precisa entender o que está acontecendo, especialmente quando sente que alguém está escondendo alguma coisa.\n\nNa universidade, aproximou-se de Laura. Apesar das diferenças, as duas se tornaram melhores amigas. Laura é intensa e espontânea, enquanto Bia é inquieta e investigativa. Foi Laura também quem percebeu primeiro o interesse de Bia por Lucas, algo que ela insiste em negar. Os dois começaram conversando sobre faculdade e tecnologia, mas acabaram desenvolvendo uma proximidade cada vez maior. Bia gosta da maneira como Lucas procura explicações, enquanto ele parece gostar de suas perguntas constantes.\n\nBia também confia em Gabriel, principalmente por sua organização. Quando ele começou a planejar a viagem para Vale do Remanso, ela fez várias perguntas sobre a propriedade, os donos, a estrada e o sinal de celular. Com Caio, entretanto, sua postura é diferente. Ela não confia completamente nele e presta atenção nas provocações, nas mudanças de comportamento e nas reações que parecem não encaixar. Prefere observar e guardar informações antes de fazer qualquer acusação.\n\nRafael possui um instinto protetor com ela, algo que Bia frequentemente considera exagerado. Mesmo assim, os dois são próximos. André também demonstra interesse por ela, embora Bia não necessariamente corresponda. Com o restante do grupo, mantém relações de convivência e amizade.\n\nNa noite anterior à viagem, Bia preparou a mochila, deixou o celular, a câmera e o power bank carregando e separou seus materiais. Laura perguntou por que ela levaria a câmera para uma simples viagem a uma chácara. Bia respondeu que talvez acontecesse alguma coisa interessante. Antes de dormir, abriu novamente a localização da propriedade e observou a região isolada de Vale do Remanso, no Paraná.\n\nNa manhã seguinte, chegou ao ponto de encontro fotografando o caminho e os momentos com o grupo. Abraçou Laura, discutiu com Rafael quando ele tentou carregar sua mochila e trocou algumas provocações com Lucas. Também observou Caio por alguns instantes, sem encontrar nada concreto que justificasse sua desconfiança. Por impulso, abriu a câmera e tirou uma fotografia de todos reunidos, aparentemente tranquilos e sorridentes.\n\nEra apenas mais um registro de uma viagem entre amigos. Bia ainda não sabia, mas aquela seria uma das últimas fotografias que tiraria sem precisar procurar uma explicação para o que estava acontecendo."
+}

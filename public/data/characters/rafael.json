@@ -1,0 +1,158 @@
+
+{
+  "id": "char_004",
+  "name": "Rafael Martins",
+  "nickname": "Rafael",
+  "age": 21,
+
+  "identity": {
+    "course": "Educação Física",
+    "university": "USP",
+    "archetype": "O Protetor",
+    "role": "Força / Proteção",
+    "quote": "Se alguém mexer com os meus, vai ter que passar por mim primeiro.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Rafael.png"
+  },
+
+  "appearance": {
+    "height": "1,88 m",
+    "body": "Corpo bastante atlético, ombros largos e aparência fisicamente imponente, resultado de anos de atividade física.",
+    "hair": "Castanhos, curtos e geralmente bem arrumados.",
+    "eyes": "Castanhos.",
+    "skin": "Levemente bronzeada.",
+    "details": "Mandíbula forte, sobrancelhas grossas e sorriso aberto e fácil.",
+    "clothing": "Camisetas esportivas, regatas, bermudas, calças de moletom e tênis. Mesmo fora da academia, parece estar sempre vestido para fazer alguma atividade física."
+  },
+
+  "personality": {
+    "summary": "Extrovertido, competitivo e cheio de energia. Fala alto, ri alto, provoca os outros e dificilmente consegue ficar parado. Apesar do jeito brincalhão, é extremamente protetor com as pessoas que ama. Costuma agir antes de pensar, principalmente quando alguém está ameaçado. Seu maior problema é nem sempre conseguir diferenciar proteção de confronto.",
+    "traits": [
+      "Protetor",
+      "Extrovertido",
+      "Competitivo",
+      "Impulsivo",
+      "Leal"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 3,
+      "justification": "São melhores amigos, com uma amizade construída em anos de confiança. Gabriel costuma fazer Rafael pensar antes de agir, enquanto Rafael ajuda Gabriel a relaxar."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 2,
+      "justification": "Rafael possui um instinto protetor com Bia. Apesar de ela reclamar quando ele exagera nos cuidados, os dois confiam um no outro."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -3,
+      "justification": "Existe uma hostilidade intensa entre os dois. As provocações de Caio frequentemente irritam Rafael, e os dois já quase chegaram às vias de fato."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 3,
+      "justification": "São namorados e estão juntos há aproximadamente oito meses. Possuem uma ligação intensa, embora algumas questões envolvendo Miguel já tenham provocado discussões."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    }
+  ],
+
+  "attributes": {
+    "for": 3,
+    "car": 1,
+    "agi": 1,
+    "vig": 3,
+    "int": 0,
+    "san": 0,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 38,
+      "maximum": 38
+    },
+    "sanity": {
+      "initial": 5,
+      "maximum": 5
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Instinto Protetor",
+    "description": "Rafael reage imediatamente quando alguém do grupo está em perigo.",
+    "effect": "Quando um aliado próximo for alvo de um ataque ou estiver prestes a sofrer uma situação perigosa, Rafael pode se mover imediatamente para tentar protegê-lo, mesmo que não seja seu turno."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Educação Física",
+      "description": "+1 em testes de Força ou Vigor envolvendo esforço físico, corrida, escalada ou resistência."
+    },
+    {
+      "name": "Condicionamento",
+      "description": "Uma vez por cena, pode ignorar a primeira penalidade de exaustão causada por esforço físico."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação e acesso aos mapas e mensagens do grupo.",
+      "spaces": 1
+    },
+    {
+      "name": "Garrafa de água",
+      "description": "Garrafa reutilizável levada para a viagem.",
+      "spaces": 1
+    },
+    {
+      "name": "Carregador",
+      "description": "Carregador pessoal para o celular.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Rafael Martins tem 21 anos e cursa Educação Física na USP. Cresceu em São Paulo, em uma família bastante movimentada. Desde pequeno sempre teve muita energia: jogava futebol na rua, corria pelo bairro e transformava qualquer brincadeira em uma competição. Nunca foi o melhor aluno, mas sempre teve facilidade para fazer amizades. Em 2024, entrou na USP e encontrou nos esportes algo de que realmente gostava.\n\nFoi na faculdade que conheceu algumas das pessoas mais importantes de sua vida. Gabriel se tornou seu melhor amigo. Os dois são praticamente opostos: Gabriel é organizado e responsável, enquanto Rafael é impulsivo e espontâneo. Mesmo assim, funcionam muito bem juntos. Gabriel consegue fazê-lo pensar antes de agir, e Rafael ajuda o amigo a simplesmente aproveitar os momentos. A amizade cresceu até se tornar quase uma irmandade.\n\nLaura apareceu através do grupo. Os dois se aproximaram por terem personalidades intensas e, depois de alguns meses, começaram a namorar. Estão juntos há aproximadamente oito meses. Rafael gosta de dizer que Laura é sua maior paz, embora saiba que ela também consegue deixá-lo irritado em segundos. As discussões envolvendo Miguel já foram motivo de alguns conflitos, mas Rafael tenta confiar nela.\n\nCom Caio, a situação é completamente diferente. As provocações constantes transformaram pequenas brincadeiras em discussões frequentes. Em uma ocasião, os dois quase chegaram às vias de fato, e Gabriel precisou intervir. Desde então, existe uma regra silenciosa no grupo: Rafael e Caio não devem ficar sozinhos quando estão irritados.\n\nCom Bia, desenvolveu um instinto protetor. A curiosidade dela e o hábito de se envolver em situações complicadas fazem Rafael querer cuidar dela, embora Bia frequentemente reclame que consegue se virar sozinha. Ele também percebeu a aproximação entre Bia e Lucas e passou a provocar o amigo sempre que encontra uma oportunidade.\n\nQuando Gabriel começou a organizar uma viagem para Vale do Remanso, no Paraná, Rafael foi um dos primeiros a aceitar. A ideia de passar alguns dias longe da faculdade e reunir todos parecia perfeita. Sua maior preocupação durante os preparativos era saber se a chácara tinha piscina. Na noite anterior, tentou arrumar a mochila, colocando e retirando roupas várias vezes. Laura perguntou se ele já havia terminado. Rafael respondeu que sim, mas acabou admitindo que não tinha certeza.\n\nNa manhã seguinte, saiu de casa atrasado e recebeu mensagens de Gabriel cobrando sua chegada. Quando finalmente encontrou o grupo, Gabriel reclamou, Rafael fez uma piada e os dois começaram a brincar como sempre. Logo encontrou Laura e foi cumprimentá-la. Bia estava próxima, Miguel conversava com Lucas e André fazia alguma piada. Caio estava encostado no carro. Os dois trocaram olhares, mas não disseram nada.\n\nRafael voltou a atenção para Laura. Por um instante, tudo parecia exatamente como queria: todos juntos, sem faculdade, provas ou problemas. Pegou a mochila, caminhou até o carro e colocou a mão na maçaneta. Ainda não havia motivo nenhum para sentir medo."
+}

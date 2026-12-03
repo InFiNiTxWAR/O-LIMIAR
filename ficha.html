@@ -1,0 +1,508 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="O Limiar — Arquivo individual." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <title>O LIMIAR — Ficha Individual</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/src/ficha.css" />
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <div id="app">
+
+    <!-- HEADER -->
+
+    <header class="sheet-nav">
+
+      <a href="./index.html" class="brand">
+        <span class="brand-symbol">O</span>
+        <span class="brand-name">O LIMIAR</span>
+      </a>
+
+      <div class="nav-center">
+        <span class="status-indicator"></span>
+        ARQUIVO INDIVIDUAL
+      </div>
+
+      <button id="logout-button" class="logout-button" type="button">
+        SAIR DA FICHA
+        <span>↗</span>
+      </button>
+
+    </header>
+
+    <!-- CONTEÚDO DA FICHA -->
+
+    <main class="sheet-container">
+
+      <!-- IDENTIDADE -->
+
+      <section class="identity-section">
+
+        <div class="identity-art">
+
+          <div class="art-background"></div>
+
+          <img
+            id="sheet-token"
+            src=""
+            alt="Token do personagem"
+          />
+
+          <div class="art-label">
+            <span>ARQUIVO VISUAL</span>
+            <span id="sheet-record">REGISTRO 001</span>
+          </div>
+
+        </div>
+
+        <div class="identity-information">
+
+          <span class="section-kicker">
+            IDENTIFICAÇÃO CONFIRMADA
+          </span>
+
+          <h1 id="sheet-name">
+            NOME DO PERSONAGEM
+          </h1>
+
+          <span id="sheet-archetype" class="identity-archetype">
+            ARQUÉTIPO
+          </span>
+
+          <p id="sheet-quote" class="identity-quote">
+            Frase do personagem.
+          </p>
+
+          <div class="identity-details">
+
+            <div>
+              <span>IDADE</span>
+              <strong id="sheet-age">—</strong>
+            </div>
+
+            <div>
+              <span>ORIGEM</span>
+              <strong id="sheet-origin">—</strong>
+            </div>
+
+            <div>
+              <span>FORMAÇÃO</span>
+              <strong id="sheet-course">—</strong>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- RECURSOS -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">01 / ESTADO ATUAL</span>
+            <h2>RECURSOS</h2>
+          </div>
+        </div>
+
+        <div class="resources-grid">
+
+          <!-- VIDA -->
+
+          <article class="resource-card health">
+
+            <div class="resource-top">
+              <span class="resource-name">VIDA</span>
+              <span class="resource-symbol">♥</span>
+            </div>
+
+            <div class="resource-number">
+              <strong id="health-current">0</strong>
+              <span>/ <span id="health-maximum">0</span></span>
+            </div>
+
+            <div class="resource-track">
+              <div id="health-bar" class="resource-fill"></div>
+            </div>
+
+            <div class="resource-controls">
+              <button type="button" data-resource="health" data-change="-1" aria-label="Diminuir vida">−</button>
+              <button type="button" data-resource="health" data-change="1" aria-label="Aumentar vida">+</button>
+            </div>
+
+          </article>
+
+          <!-- SANIDADE -->
+
+          <article class="resource-card sanity">
+
+            <div class="resource-top">
+              <span class="resource-name">SANIDADE</span>
+              <span class="resource-symbol">◉</span>
+            </div>
+
+            <div class="resource-number">
+              <strong id="sanity-current">0</strong>
+              <span>/ <span id="sanity-maximum">0</span></span>
+            </div>
+
+            <div class="resource-track">
+              <div id="sanity-bar" class="resource-fill"></div>
+            </div>
+
+            <div class="resource-controls">
+              <button type="button" data-resource="sanity" data-change="-1" aria-label="Diminuir sanidade">−</button>
+              <button type="button" data-resource="sanity" data-change="1" aria-label="Aumentar sanidade">+</button>
+            </div>
+
+          </article>
+
+          <!-- ENERGIA -->
+
+          <article class="resource-card energy">
+
+            <div class="resource-top">
+              <span class="resource-name">ENERGIA</span>
+              <span class="resource-symbol">ϟ</span>
+            </div>
+
+            <div class="resource-number">
+              <strong id="energy-current">0</strong>
+              <span>/ <span id="energy-maximum">0</span></span>
+            </div>
+
+            <div class="resource-track">
+              <div id="energy-bar" class="resource-fill"></div>
+            </div>
+
+            <div class="resource-controls">
+              <button type="button" data-resource="energy" data-change="-1" aria-label="Diminuir energia">−</button>
+              <button type="button" data-resource="energy" data-change="1" aria-label="Aumentar energia">+</button>
+            </div>
+
+            <p class="resource-rule">
+              5 iniciais + 5 por FOR
+            </p>
+
+          </article>
+
+          <!-- FÔLEGO EXTREMO -->
+
+          <article class="resource-card breath">
+
+            <div class="resource-top">
+              <span class="resource-name">FÔLEGO EXTREMO</span>
+              <span class="resource-symbol">↗</span>
+            </div>
+
+            <div class="resource-number">
+              <strong id="breath-current">0</strong>
+              <span>/ <span id="breath-maximum">0</span></span>
+            </div>
+
+            <div class="resource-track">
+              <div id="breath-bar" class="resource-fill"></div>
+            </div>
+
+            <div class="resource-controls">
+              <button type="button" data-resource="breath" data-change="-1" aria-label="Diminuir fôlego">−</button>
+              <button type="button" data-resource="breath" data-change="1" aria-label="Aumentar fôlego">+</button>
+            </div>
+
+            <p class="resource-rule">
+              3 iniciais + 3 por AGI
+            </p>
+
+          </article>
+
+        </div>
+
+        <div class="breath-warning">
+          <span>!</span>
+          <p>
+            Durante perseguições, anuncie o gasto de Fôlego Extremo
+            antes da realização do teste. Ao chegar a zero, você
+            fica sem fôlego e pode ser alcançado.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- ATRIBUTOS -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">02 / CAPACIDADES</span>
+            <h2>ATRIBUTOS</h2>
+          </div>
+
+          <div class="attributes-total">
+            <span>TOTAL</span>
+            <strong id="attributes-total">0</strong>
+          </div>
+        </div>
+
+        <div class="attributes-grid">
+
+          <article class="attribute-card">
+            <span>FOR</span>
+            <strong id="attribute-for">0</strong>
+            <small>FORÇA</small>
+          </article>
+
+          <article class="attribute-card">
+            <span>CAR</span>
+            <strong id="attribute-car">0</strong>
+            <small>CARISMA</small>
+          </article>
+
+          <article class="attribute-card">
+            <span>AGI</span>
+            <strong id="attribute-agi">0</strong>
+            <small>AGILIDADE</small>
+          </article>
+
+          <article class="attribute-card">
+            <span>VIG</span>
+            <strong id="attribute-vig">0</strong>
+            <small>VIGOR</small>
+          </article>
+
+          <article class="attribute-card">
+            <span>INT</span>
+            <strong id="attribute-int">0</strong>
+            <small>INTELIGÊNCIA</small>
+          </article>
+
+          <article class="attribute-card">
+            <span>SAN</span>
+            <strong id="attribute-san">0</strong>
+            <small>SANIDADE</small>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- PERFIL -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">03 / IDENTIDADE</span>
+            <h2>PERFIL PESSOAL</h2>
+          </div>
+        </div>
+
+        <div class="information-grid">
+
+          <article class="information-card">
+            <h3>PERSONALIDADE</h3>
+            <p id="sheet-personality">Informações não disponíveis.</p>
+            <div id="sheet-traits" class="traits-list"></div>
+          </article>
+
+          <article class="information-card">
+            <h3>APARÊNCIA</h3>
+            <p id="sheet-appearance">Informações não disponíveis.</p>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- HABILIDADES -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">04 / CAPACIDADES ESPECIAIS</span>
+            <h2>HABILIDADES</h2>
+          </div>
+        </div>
+
+        <article class="ability-card">
+
+          <span class="section-kicker">HABILIDADE EXCLUSIVA</span>
+
+          <h3 id="ability-name">—</h3>
+
+          <p id="ability-description">
+            Nenhuma informação disponível.
+          </p>
+
+          <div id="ability-effect"></div>
+
+        </article>
+
+        <div id="area-buffs" class="buffs-list"></div>
+
+      </section>
+
+      <!-- RELACIONAMENTOS -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">05 / VÍNCULOS</span>
+            <h2>RELACIONAMENTOS</h2>
+          </div>
+        </div>
+
+        <div id="relationships-list" class="information-grid"></div>
+
+      </section>
+
+      <!-- INVENTÁRIO E CONDIÇÕES -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">06 / SITUAÇÃO</span>
+            <h2>INVENTÁRIO E CONDIÇÕES</h2>
+          </div>
+        </div>
+
+        <div class="information-grid">
+
+          <!-- INVENTÁRIO -->
+
+          <article class="information-card inventory-section" id="inventory-section">
+
+            <h3>INVENTÁRIO</h3>
+
+            <div class="inventory-capacity">
+              <div>
+                <span class="inventory-capacity-label">ESPAÇOS OCUPADOS</span>
+                <strong id="inventory-count">0 / 0</strong>
+              </div>
+
+              <div class="inventory-capacity-track">
+                <div id="inventory-capacity-bar"></div>
+              </div>
+            </div>
+
+            <div id="inventory-warning" class="inventory-warning" hidden>
+              <strong>SOBRECARGA</strong>
+              <p>
+                Você ultrapassou sua capacidade de carga.
+                Descarte um ou mais objetos para recuperar sua mobilidade.
+              </p>
+              <span>Penalidade ativa: -5 em testes de Agilidade e Vigor.</span>
+            </div>
+
+            <div id="inventory-list" class="inventory-list"></div>
+
+            <form id="inventory-form" class="inventory-form">
+
+              <h3>ADICIONAR OBJETO</h3>
+
+              <label for="inventory-item-name">Nome do objeto</label>
+              <input
+                id="inventory-item-name"
+                type="text"
+                placeholder="Ex.: Lanterna"
+                maxlength="60"
+                required
+              />
+
+              <label for="inventory-item-description">Observação</label>
+              <input
+                id="inventory-item-description"
+                type="text"
+                placeholder="Ex.: Encontrada na garagem"
+                maxlength="140"
+              />
+
+              <button type="submit" class="inventory-add-button">
+                + ADICIONAR OBJETO
+              </button>
+
+            </form>
+
+            <p class="inventory-rule">
+              Cada objeto ocupa um espaço. Mochilas e bolsas não aumentam sua capacidade.
+            </p>
+
+          </article>
+
+          <!-- CONDIÇÕES -->
+
+          <article class="information-card">
+            <h3>CONDIÇÕES</h3>
+            <ul id="conditions-list">
+              <li>Nenhuma condição registrada.</li>
+            </ul>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- HISTÓRIA -->
+
+      <section class="sheet-section">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">07 / PASSADO</span>
+            <h2>HISTÓRIA</h2>
+          </div>
+        </div>
+
+        <article class="biography-card">
+          <p id="sheet-biography">
+            História não disponível.
+          </p>
+        </article>
+
+      </section>
+
+      <!-- RODAPÉ -->
+
+      <footer class="sheet-footer">
+
+        <span>O LIMIAR © 2026</span>
+        <span>CHÁCARA SANTA HELENA</span>
+        <span>VOCÊ NÃO ESTÁ SOZINHO.</span>
+
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script type="module" src="/src/ficha.js"></script>
+
+</body>
+</html>

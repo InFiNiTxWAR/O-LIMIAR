@@ -1,0 +1,160 @@
+
+{
+  "id": "char_003",
+  "name": "Lucas Ferraz",
+  "nickname": "Lucas",
+  "age": 22,
+
+  "identity": {
+    "course": "Engenharia de Computação",
+    "university": "USP",
+    "archetype": "O Racional",
+    "role": "Tecnologia / Investigação",
+    "quote": "Se não existe uma explicação, então a gente só ainda não encontrou.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Lucas.png"
+  },
+
+  "appearance": {
+    "height": "1,78 m",
+    "body": "Corpo magro e aparência um pouco desleixada, principalmente por passar muito tempo estudando ou mexendo em computadores.",
+    "hair": "Preto, médio e naturalmente bagunçado, com algumas mechas caindo sobre a testa.",
+    "eyes": "Castanho-escuros, frequentemente com aparência cansada.",
+    "skin": "Clara.",
+    "details": "Usa óculos de armação fina e possui algumas pequenas marcas de acne no rosto.",
+    "clothing": "Camisetas de bandas ou estampas discretas, calça jeans, tênis e moletom. Quase sempre carrega uma mochila com cabos, carregadores e equipamentos."
+  },
+
+  "personality": {
+    "summary": "Inteligente, observador e extremamente lógico. Lucas prefere entender alguma coisa antes de acreditar nela. Pesquisa, compara informações e procura contradições sempre que algo não faz sentido. Também é sarcástico e costuma usar o humor para provocar os outros, embora esconda uma preocupação muito maior do que demonstra.",
+    "traits": [
+      "Inteligente",
+      "Observador",
+      "Lógico",
+      "Sarcástico",
+      "Questionador"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 1,
+      "justification": "Lucas respeita a capacidade de Helena de observar comportamentos e perceber detalhes que passam despercebidos."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 2,
+      "justification": "Existe um interesse romântico mútuo. Os dois passam bastante tempo conversando e investigando assuntos juntos, mas nenhum admite o que sente."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -2,
+      "justification": "Os dois possuem uma rivalidade constante. Lucas considera Caio irresponsável e infantil, enquanto Caio o considera arrogante e convencido."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 2,
+      "justification": "Possuem uma amizade baseada em interesses em comum e confiança. Conseguem passar bastante tempo juntos sem precisar conversar o tempo inteiro."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 3,
+      "justification": "São muito próximos e possuem uma maneira semelhante de enxergar diversas situações, apesar das diferenças de personalidade."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    }
+  ],
+
+  "attributes": {
+    "for": 0,
+    "car": 1,
+    "agi": 1,
+    "vig": 1,
+    "int": 3,
+    "san": 2,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 15,
+      "maximum": 15
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Raciocínio Lógico",
+    "description": "Lucas consegue conectar informações que outras pessoas normalmente ignorariam.",
+    "effect": "Uma vez por investigação, Lucas pode pedir ao Mestre uma pista adicional relacionada a um objeto, local ou acontecimento que já tenha sido investigado."
+  },
+
+
+"areaBuffs": [
+  {
+    "name": "Engenharia da Computação",
+    "description": "+1 em testes de Intelecto envolvendo tecnologia, computadores, eletrônicos ou sistemas."
+  },
+  {
+    "name": "Análise Técnica",
+    "description": "Pode tentar entender o funcionamento de um aparelho ou sistema mesmo sem conhecer previamente aquele equipamento."
+  }
+],
+
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação, pesquisas e acesso a mapas.",
+      "spaces": 1
+    },
+    {
+      "name": "Notebook",
+      "description": "Equipamento pessoal utilizado para estudos, programação e análise de informações.",
+      "spaces": 1
+    },
+    {
+      "name": "Kit de cabos e acessórios",
+      "description": "Conjunto de cabos, carregadores e pequenos equipamentos eletrônicos.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Lucas Ferraz tem 22 anos e cursa Engenharia de Computação na USP. Cresceu em São Paulo, em uma família que sempre valorizou os estudos e a independência. Desde pequeno demonstrava curiosidade por tecnologia, desmontando computadores, controles e celulares para descobrir como funcionavam. Nem sempre conseguia montar tudo novamente, mas isso nunca diminuiu seu interesse.\n\nNa escola, preferia poucos amigos e conversas que realmente lhe interessassem. Enquanto outras pessoas queriam saber o que estava acontecendo, Lucas queria entender por que aquilo acontecia. Em 2024, entrou na USP e encontrou na Engenharia de Computação um ambiente onde sua curiosidade finalmente fazia sentido. Passava horas estudando programação, sistemas e eletrônica, mas foi na universidade que também começou a construir suas amizades.\n\nAndré foi uma das pessoas com quem mais se identificou. Os dois possuem uma amizade muito próxima, apesar de André ser mais descontraído e Lucas tentar encontrar explicações para praticamente tudo. Miguel também se aproximou dele, e os dois desenvolveram uma amizade tranquila, baseada em interesses em comum e confiança.\n\nCom Helena, Lucas sempre teve respeito pela capacidade de observação dela. Enquanto ele procura padrões em fatos, Helena percebe padrões nas pessoas. Apesar de algumas diferenças, confia nas conclusões dela mais do que costuma admitir.\n\nCaio, por outro lado, é praticamente seu oposto. As provocações constantes de Caio e a necessidade de Lucas de provar que ele está errado transformaram pequenas brincadeiras em discussões frequentes. Lucas o considera irresponsável e infantil, enquanto Caio o acha insuportavelmente convencido.\n\nMas existe alguém que consegue quebrar um pouco sua postura racional: Beatriz, a Bia. Lucas a conheceu através de Laura e se aproximou dela por causa da curiosidade que os dois compartilham. Ela gosta de fotografar, guardar informações e fazer perguntas; ele gosta de analisar sistemas e encontrar explicações. As conversas começaram com assuntos da faculdade e passaram a durar horas. Os dois possuem sentimentos um pelo outro, mas nenhum admite abertamente. Laura já percebeu, e até Caio usa isso para provocá-lo.\n\nNo segundo semestre de 2026, com a rotina universitária cada vez mais pesada, Gabriel começou a insistir em reunir o grupo para uma viagem. Lucas não ficou imediatamente convencido sobre passar alguns dias em uma propriedade isolada no interior do Paraná. Antes de aceitar, pesquisou a localização, as estradas, a cobertura de celular, a previsão do tempo, as distâncias e as rotas alternativas. Não encontrou nada que justificasse desistir.\n\nNa noite anterior à viagem, Lucas ainda estava diante do computador, com o mapa de São Paulo até Vale do Remanso aberto na tela. Ao lado, havia uma mochila parcialmente pronta, seu notebook, celular, carregador e alguns equipamentos. Bia perguntou por mensagem se ele já tinha feito as malas. Ele respondeu que sim, embora ainda estivesse organizando tudo. A conversa terminou com uma brincadeira e um sorriso que ele provavelmente não admitiria.\n\nNa manhã seguinte, terminou de preparar a mochila e conferiu a rota mais uma vez. No grupo, Gabriel confirmava o horário, Rafael perguntava sobre a comida, Caio fazia piadas e André respondia com outras. Bia enviou uma foto da mala. Lucas apenas reagiu à mensagem.\n\nQuando chegou ao ponto combinado, percebeu que Bia já estava esperando. Ela sorriu e comentou que ele havia chegado por último. Lucas respondeu que o horário estava errado. Depois de algumas brincadeiras, olhou para o carro e para a estrada. Sentiu algo estranho, uma sensação que não conseguia explicar. E aquilo o incomodou justamente porque não tinha uma explicação. Respirou fundo, abriu a porta do carro e parou por um instante antes de entrar."
+}

@@ -1,0 +1,436 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="O Limiar — Central de acesso dos sobreviventes." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <title>O LIMIAR — Central de Acesso</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <div id="app">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+      <a href="./index.html" class="brand">
+        <span class="brand-symbol">O</span>
+        <span class="brand-name">O LIMIAR</span>
+      </a>
+
+      <div class="header-center">
+        <span class="status-indicator"></span>
+        CENTRAL DE SOBREVIVÊNCIA
+      </div>
+
+      <div class="header-right">
+        <span class="system-label">ARQUIVO Nº 001</span>
+        <span class="header-divider"></span>
+        <span class="system-version">V. 2.0</span>
+      </div>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <main class="main-container">
+
+      <!-- INTRODUÇÃO -->
+
+      <section class="intro">
+
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          SISTEMA DE ACESSO
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <h1>
+          NEM TODOS<br />
+          <span>VÃO SOBREVIVER.</span>
+        </h1>
+
+        <p class="intro-description">
+          Os arquivos da Chácara Santa Helena permanecem disponíveis.
+          Escolha uma área para continuar.
+        </p>
+
+      </section>
+
+      <!-- NAVEGAÇÃO PRINCIPAL -->
+
+      <section class="central-navigation">
+
+        <div class="navigation-heading">
+          <div>
+            <span class="section-index">CENTRAL DE OPERAÇÕES</span>
+            <h2>ÁREAS DISPONÍVEIS</h2>
+          </div>
+
+          <span class="navigation-counter">03 REGISTROS</span>
+        </div>
+
+        <div class="navigation-grid">
+
+          <!-- SOBREVIVENTES -->
+
+          <a href="#survivor-access" class="navigation-card survivor-card">
+
+            <div class="navigation-card-top">
+              <span class="card-number">01</span>
+              <span class="card-status">
+                <span class="status-indicator"></span>
+                DISPONÍVEL
+              </span>
+            </div>
+
+            <div class="navigation-icon">
+              <span>01</span>
+            </div>
+
+            <div class="navigation-card-content">
+              <span class="card-category">ÁREA DOS JOGADORES</span>
+              <h3>ARQUIVO DOS<br />SOBREVIVENTES</h3>
+
+              <p>
+                Acesse sua ficha individual, atributos, inventário,
+                condições e informações pessoais.
+              </p>
+            </div>
+
+            <div class="navigation-card-footer">
+              <span>ACESSAR REGISTRO</span>
+              <span class="card-arrow">→</span>
+            </div>
+
+          </a>
+
+          <!-- PERSONAGENS / VOTAÇÃO -->
+
+          <a href="./votacao.html" class="navigation-card characters-card">
+
+            <div class="navigation-card-top">
+              <span class="card-number">02</span>
+              <span class="card-status">
+                <span class="status-indicator"></span>
+                DISPONÍVEL
+              </span>
+            </div>
+
+            <div class="navigation-icon">
+              <span>10</span>
+            </div>
+
+            <div class="navigation-card-content">
+              <span class="card-category">SELEÇÃO DE PERSONAGENS</span>
+              <h3>REGISTRO DOS<br />INDIVÍDUOS</h3>
+
+              <p>
+                Conheça os dez personagens, consulte suas apresentações
+                e participe da votação.
+              </p>
+            </div>
+
+            <div class="navigation-card-footer">
+              <span>VER PERSONAGENS</span>
+              <span class="card-arrow">→</span>
+            </div>
+
+          </a>
+
+          <!-- MESTRE -->
+
+          <a href="#master-access" class="navigation-card master-card">
+
+            <div class="navigation-card-top">
+              <span class="card-number">03</span>
+              <span class="card-status restricted-status">
+                <span class="status-indicator"></span>
+                RESTRITO
+              </span>
+            </div>
+
+            <div class="navigation-icon">
+              <span>!</span>
+            </div>
+
+            <div class="navigation-card-content">
+              <span class="card-category">ÁREA EXCLUSIVA</span>
+              <h3>PAINEL DO<br />MESTRE</h3>
+
+              <p>
+                Controle de ameaças, arquivos confidenciais,
+                informações do assassino e gerenciamento da sessão.
+              </p>
+            </div>
+
+            <div class="navigation-card-footer">
+              <span>ACESSO RESTRITO</span>
+              <span class="card-arrow">→</span>
+            </div>
+
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- ACESSO DOS SOBREVIVENTES -->
+
+      <section id="survivor-access" class="access-layout">
+
+        <!-- PAINEL VISUAL -->
+
+        <div class="character-stage">
+
+          <div class="stage-top">
+            <span>REGISTRO DE INDIVÍDUO</span>
+            <span class="stage-number" id="stage-number">
+              REGISTRO Nº ---
+            </span>
+          </div>
+
+          <div class="character-placeholder">
+
+            <div class="character-grid"></div>
+
+            <div class="character-circle circle-one"></div>
+            <div class="character-circle circle-two"></div>
+
+            <div class="character-placeholder-content">
+
+              <span class="placeholder-symbol">?</span>
+
+              <span class="placeholder-title" id="stage-title">
+                IDENTIDADE NÃO SELECIONADA
+              </span>
+
+              <span class="placeholder-description" id="stage-description">
+                AGUARDANDO IDENTIFICAÇÃO DO PERSONAGEM
+              </span>
+
+            </div>
+
+            <div class="character-bottom-label">
+              <span>FIGURA 01</span>
+              <span>ARQUIVO VISUAL</span>
+            </div>
+
+          </div>
+
+          <div class="stage-footer">
+            <span>DOCUMENTO CONFIDENCIAL</span>
+            <span>CLASSIFICAÇÃO: RESTRITA</span>
+          </div>
+
+        </div>
+
+        <!-- LOGIN DOS JOGADORES -->
+
+        <div class="access-panel">
+
+          <div class="panel-heading">
+            <span class="panel-index">01 / SOBREVIVENTES</span>
+            <span class="panel-line"></span>
+          </div>
+
+          <div class="access-title">
+
+            <span class="small-title">IDENTIFICAÇÃO NECESSÁRIA</span>
+
+            <h2>
+              ACESSAR MEU<br />
+              REGISTRO
+            </h2>
+
+            <p>
+              Selecione seu personagem e informe seu código individual.
+            </p>
+
+          </div>
+
+          <form id="access-form">
+
+            <div class="field-group">
+
+              <label for="character">
+                SELECIONE SEU PERSONAGEM
+              </label>
+
+              <div class="select-wrapper">
+
+                <select id="character" name="character" required>
+
+                  <option value="">Selecione um personagem</option>
+
+                  <option value="char_001">Gabriel Vasconcelos</option>
+                  <option value="char_002">Helena Almeida</option>
+                  <option value="char_003">Lucas Ferraz</option>
+                  <option value="char_004">Rafael Martins</option>
+                  <option value="char_005">Beatriz Nogueira</option>
+                  <option value="char_006">Caio Mendes</option>
+                  <option value="char_007">Miguel Azevedo</option>
+                  <option value="char_008">Laura Campos</option>
+                  <option value="char_009">André Vieira</option>
+                  <option value="char_010">Marina Costa</option>
+
+                </select>
+
+                <span class="select-arrow">⌄</span>
+
+              </div>
+
+            </div>
+
+            <div class="field-group">
+
+              <label for="password">
+                CÓDIGO DE ACESSO
+              </label>
+
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Digite sua senha individual"
+                autocomplete="current-password"
+                required
+              />
+
+            </div>
+
+            <button type="submit" class="access-button">
+
+              <span>ACESSAR MEU REGISTRO</span>
+              <span class="button-arrow">→</span>
+
+            </button>
+
+          </form>
+
+          <div id="access-message" class="access-message" aria-live="polite"></div>
+
+          <div class="access-warning">
+
+            <span class="warning-symbol">!</span>
+
+            <p>
+              O acesso é individual e intransferível.
+              Todas as informações são confidenciais.
+            </p>
+
+          </div>
+
+          <div class="panel-footer">
+            <span>CHÁCARA SANTA HELENA</span>
+            <span>1996 — REGISTROS ATIVOS</span>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ACESSO DO MESTRE -->
+
+      <section id="master-access" class="master-access-section">
+
+        <div class="master-access-header">
+          <span class="section-index">03 / AUTORIZAÇÃO ESPECIAL</span>
+          <span class="restricted-label">ACESSO RESTRITO</span>
+        </div>
+
+        <div class="master-access-content">
+
+          <div>
+            <span class="master-access-category">SOMENTE MESTRE</span>
+
+            <h2>ÁREA DE<br />CONTROLE</h2>
+
+            <p>
+              Acesso aos arquivos confidenciais, controle do assassino
+              e informações que não devem ser reveladas aos sobreviventes.
+            </p>
+          </div>
+
+          <form id="master-access-form">
+
+            <label for="master-password">
+              SENHA DO MESTRE
+            </label>
+
+            <input
+              type="password"
+              id="master-password"
+              name="master-password"
+              placeholder="Informe o código de autorização"
+              autocomplete="current-password"
+              required
+            />
+
+            <button type="submit" class="master-access-button">
+              <span>ENTRAR NO PAINEL</span>
+              <span>→</span>
+            </button>
+
+            <div
+              id="master-access-message"
+              class="access-message"
+              aria-live="polite"
+            ></div>
+
+          </form>
+
+        </div>
+
+        <div class="master-access-footer">
+          <span>ARQUIVO CONFIDENCIAL</span>
+          <span>ACESSO MONITORADO</span>
+        </div>
+
+      </section>
+
+      <!-- FOOTER -->
+
+      <footer class="footer">
+
+        <span>O LIMIAR © 2026</span>
+
+        <div class="footer-center">
+          <span class="footer-dot"></span>
+          SISTEMA OPERACIONAL
+        </div>
+
+        <span>VOCÊ NÃO ESTÁ SOZINHO.</span>
+
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+
+{
+  "id": "char_007",
+  "name": "Miguel Azevedo",
+  "nickname": "Miguel",
+  "age": 22,
+
+  "identity": {
+    "course": "Arquitetura e Urbanismo",
+    "university": "USP",
+    "archetype": "O Reservado",
+    "role": "Observação / Exploração",
+    "quote": "Nem tudo que parece tranquilo realmente está.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Miguel.png"
+  },
+
+  "appearance": {
+    "height": "1,84 m",
+    "body": "Corpo esguio, postura controlada e aparência elegante.",
+    "hair": "Preto, liso e bem cuidado.",
+    "eyes": "Castanho-escuros.",
+    "skin": "Clara.",
+    "details": "Expressão discreta e olhar atento. Costuma observar as pessoas e o ambiente antes de participar de uma conversa.",
+    "clothing": "Camisas de boa qualidade, calças ajustadas e sapatos discretos. Prefere roupas elegantes sem chamar muita atenção e costuma usar um relógio."
+  },
+
+  "personality": {
+    "summary": "Miguel é reservado, observador e difícil de interpretar. Fala pouco, mas presta atenção em praticamente tudo. Enquanto os outros discutem, ele observa; enquanto alguém conta uma história, percebe aquilo que ficou de fora. Cresceu em uma família extremamente rica, mas não gosta de falar sobre dinheiro nem de ostentar. Prefere manter seus problemas para si e costuma pensar bastante antes de tomar qualquer decisão.",
+    "traits": [
+      "Reservado",
+      "Observador",
+      "Discreto",
+      "Analítico",
+      "Controlado"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 0,
+      "justification": "Possuem uma relação pouco definida. Miguel respeita a organização de Gabriel, mas os dois ainda não desenvolveram uma proximidade especial."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 3,
+      "justification": "Helena é uma das pessoas em quem Miguel mais confia. Ela nunca o tratou de maneira diferente por causa de sua condição financeira e consegue compreender seus silêncios. É uma amizade profunda e muito importante para os dois."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 2,
+      "justification": "Possuem uma amizade construída por interesses em comum. Os dois estudam na USP e conseguem passar bastante tempo juntos sem precisar preencher o silêncio. Existe confiança e respeito entre eles."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 0,
+      "justification": "Mantêm uma convivência comum dentro do grupo, sem proximidade ou conflitos especialmente marcantes."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 0,
+      "justification": "Possuem uma relação pouco definida. Convivem dentro do grupo, mas ainda não desenvolveram uma amizade particularmente próxima."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -1,
+      "justification": "Miguel não confia completamente em Caio. Incomoda-se com a maneira como ele transforma situações sérias em piadas e provoca pessoas que estão desconfortáveis. Miguel sente que Caio esconde algo por trás de seu comportamento."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": -2,
+      "justification": "Possuem uma relação complicada, marcada por discussões sérias. Laura considera Miguel frio e acredita que ele esconde coisas, enquanto Miguel a considera impulsiva. Os dois têm dificuldade para compreender a maneira como o outro lida com os problemas."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 0,
+      "justification": "Mantêm uma convivência pouco definida dentro do grupo, sem grandes conflitos ou proximidade especial."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 0,
+      "justification": "Possuem uma relação neutra. Convivem com os demais integrantes do grupo, mas não estabeleceram um vínculo particularmente próximo."
+    }
+  ],
+
+  "attributes": {
+    "for": 1,
+    "car": 1,
+    "agi": 1,
+    "vig": 2,
+    "int": 2,
+    "san": 1,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 28,
+      "maximum": 28
+    },
+    "sanity": {
+      "initial": 10,
+      "maximum": 10
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Percepção Espacial",
+    "description": "Miguel possui facilidade para compreender a organização dos ambientes e perceber detalhes sobre a disposição dos espaços.",
+    "effect": "Ao entrar em um local, Miguel pode perguntar ao Mestre sobre possíveis saídas, rotas alternativas, pontos cegos, esconderijos, entradas ou posições estratégicas. O Mestre informa aquilo que Miguel consegue identificar por meio de sua observação."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Arquitetura",
+      "description": "+1 em testes de Intelecto envolvendo estruturas, construções, plantas ou ambientes."
+    },
+    {
+      "name": "Leitura de Ambiente",
+      "description": "Pode identificar uma possível rota, entrada, saída ou ponto estrutural importante de um local."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação, mensagens e acesso à internet.",
+      "spaces": 1
+    },
+    {
+      "name": "Câmera",
+      "description": "Utilizada para fotografias e registros pessoais.",
+      "spaces": 1
+    },
+    {
+      "name": "Carregador",
+      "description": "Carregador pessoal para seus aparelhos eletrônicos.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Miguel Azevedo tem 22 anos e cursa Arquitetura e Urbanismo na USP. Nasceu em uma das famílias mais tradicionais e bem-sucedidas de São Paulo. Seu pai é empresário e sua mãe trabalha com investimentos e projetos imobiliários. Desde pequeno, cresceu cercado de expectativas: boas escolas, boas notas, boas amizades e um futuro cuidadosamente planejado. Apesar de nunca ter precisado se preocupar com dinheiro, Miguel não é arrogante. Pelo contrário, prefere evitar assuntos relacionados à condição financeira de sua família e não gosta de chamar atenção para isso.\n\nDurante a adolescência, desenvolveu interesse por arquitetura. Gostava de desenhar prédios, observar cidades e entender como os espaços eram construídos. Mas seu interesse não se limitava à estética. Miguel também observava como as pessoas ocupavam os ambientes: quem procurava uma saída, quem preferia ficar sozinho e quem evitava determinados lugares. Aos poucos, esse hábito se tornou parte de sua personalidade.\n\nEm 2024, entrou na USP para cursar Arquitetura e Urbanismo. A universidade foi uma das primeiras experiências em que sentiu estar fazendo algo por escolha própria. Foi também onde conheceu Lucas. A amizade dos dois aconteceu naturalmente, construída por interesses em comum e pela facilidade de permanecerem juntos sem precisar conversar o tempo inteiro. Lucas gosta da inteligência de Miguel, enquanto Miguel respeita a maneira como Lucas pensa.\n\nHelena também se tornou uma das pessoas mais importantes de sua vida. Ela nunca o tratou como apenas o garoto rico e nunca tentou se aproximar por causa do dinheiro de sua família. Também nunca teve medo de seus silêncios. Miguel confia profundamente nela e, quando precisa conversar sobre algo que não consegue compartilhar com os outros, costuma procurá-la. Muitas vezes, Helena consegue compreender o que ele sente sem que precise explicar tudo.\n\nCom Laura, entretanto, a relação é bastante complicada. Os dois já tiveram discussões sérias. Laura considera Miguel frio e acredita que ele esconde coisas, enquanto Miguel considera Laura impulsiva e sente que ela exige dele uma abertura que nem sempre consegue oferecer. Ela prefere falar sobre o que sente; ele costuma guardar seus problemas. Essa diferença criou ressentimentos que ainda não foram resolvidos.\n\nCaio também desperta desconfiança em Miguel. Ele não gosta da maneira como Caio transforma situações sérias em piadas, principalmente quando percebe que alguém está desconfortável. Já presenciou suas provocações contra Rafael, Lucas e Gabriel e acredita que existe algo pouco sincero por trás daquele comportamento. Miguel não sabe exatamente o que Caio esconde, mas sua percepção diz que há alguma coisa.\n\nQuando Gabriel começou a organizar a viagem para Vale do Remanso, Miguel não demonstrou muita empolgação. A ideia de passar alguns dias em uma chácara isolada não parecia especialmente necessária. Mesmo assim, Helena, Lucas e Laura iriam, e ele decidiu participar. A questão financeira nunca foi um problema. Quando Gabriel enviou o valor que cada pessoa deveria pagar, Miguel ofereceu pagar por todos, mas Gabriel recusou. No final, Miguel transferiu exatamente sua parte, sem insistir.\n\nNa noite anterior à viagem, estava em seu apartamento, um lugar grande e silencioso, com janelas enormes e vista para a cidade. Organizou a mochila com algumas roupas, material de desenho, celular, câmera e carregador. Recebeu uma mensagem de Helena perguntando se realmente iria. Respondeu que sim. Pouco depois, Lucas perguntou se levaria o notebook, e Miguel respondeu que sim, porque sabia que o amigo provavelmente iria querer utilizá-lo.\n\nNa manhã seguinte, o motorista da família o deixou próximo ao ponto combinado. Ao encontrar os amigos, recebeu algumas brincadeiras sobre sua condição financeira. Miguel respondeu com seu humor discreto, sem demonstrar incômodo. Observou Gabriel organizando os carros, Rafael conversando com Laura, Bia mexendo na câmera, Lucas discutindo alguma coisa com André e Helena por perto. Caio também estava ali, fazendo suas piadas de sempre.\n\nMiguel percebeu pequenos sinais de tensão. Olhares demorados, assuntos evitados e ressentimentos que ninguém parecia disposto a mencionar. Por alguns segundos, apenas observou o grupo. Depois colocou a mochila no ombro e caminhou até o carro. Antes de entrar, olhou para a estrada e para os amigos. Por algum motivo, teve a sensação de que deveria memorizar aquele momento, como se aquela fosse a última vez que todos estariam juntos daquele jeito."
+}

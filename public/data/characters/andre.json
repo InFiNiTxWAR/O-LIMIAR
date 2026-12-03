@@ -1,0 +1,158 @@
+
+{
+  "id": "char_009",
+  "name": "André Vieira",
+  "nickname": "André",
+  "age": 20,
+
+  "identity": {
+    "course": "Engenharia de Software",
+    "university": "Universidade nos Estados Unidos",
+    "archetype": "O Cético",
+    "role": "Tecnologia / Improviso",
+    "quote": "Se existe uma explicação lógica, eu quero ouvir. Se não existe... provavelmente alguém está zoando a nossa cara.",
+    "origin": "Brasil"
+  },
+
+  "images": {
+    "token": "/assets/characters/Andre.png"
+  },
+
+  "appearance": {
+    "height": "1,76 m",
+    "body": "Magro, com aparência descontraída.",
+    "hair": "Cabelos castanhos, curtos e bagunçados, geralmente como se tivesse acabado de levantar da cama.",
+    "eyes": "Castanhos, com expressão frequentemente divertida ou irônica.",
+    "skin": "Clara.",
+    "features": "Pequena cicatriz na sobrancelha esquerda, resultado de uma queda durante a infância.",
+    "style": "Camisetas, moletons, jeans, tênis e bonés. Algumas de suas roupas possuem estampas de universidades e marcas americanas."
+  },
+
+  "personality": {
+    "summary": "André é inteligente, descontraído e extremamente cético. Dificilmente acredita em alguma coisa sem uma explicação lógica. Costuma fazer piadas mesmo em situações preocupantes, usando o humor para aliviar momentos desconfortáveis. Sempre tenta encontrar uma explicação racional para acontecimentos estranhos, mas teme a possibilidade de descobrir que nem tudo possui uma explicação.",
+    "traits": [
+      "Cético",
+      "Inteligente",
+      "Descontraído",
+      "Sarcástico",
+      "Improvisador"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 2,
+      "justification": "Amizade antiga. Os dois se conheceram durante a adolescência e mantiveram contato mesmo depois de André se mudar para os Estados Unidos."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 3,
+      "justification": "Muito próximos. Compartilham interesses por computadores, jogos, programação e tecnologia. Lucas é mais sério, enquanto André prefere experimentar e improvisar."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 0,
+      "justification": "Relação pouco definida. Rafael frequentemente perde a paciência com as brincadeiras de André e Caio."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 1,
+      "justification": "André tem uma queda por Bia, mas nunca teve coragem de falar diretamente. O interesse não implica reciprocidade."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": 2,
+      "justification": "Parceiros nas brincadeiras. Os dois compartilham o hábito de provocar os outros e frequentemente passam dos limites das próprias piadas."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    }
+  ],
+
+  "attributes": {
+    "for": 0,
+    "car": 2,
+    "agi": 1,
+    "vig": 1,
+    "int": 3,
+    "san": 1,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 10,
+      "maximum": 10
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Improviso",
+    "description": "André consegue encontrar soluções utilizando praticamente qualquer coisa ao seu redor.",
+    "effect": "Uma vez por cena, André pode declarar que possui ou consegue improvisar um pequeno recurso plausível, desde que existam objetos no ambiente que permitam isso. O item não pode ser algo raro, impossível ou que altere drasticamente a situação."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Engenharia de Software",
+      "description": "+1 em testes de Intelecto envolvendo tecnologia, programação, sistemas e eletrônicos."
+    },
+    {
+      "name": "Gambiarra",
+      "description": "Uma vez por cena, pode tentar improvisar uma solução utilizando objetos disponíveis."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Aparelho pessoal utilizado para comunicação, mensagens e registros.",
+      "spaces": 1
+    },
+    {
+      "name": "Notebook",
+      "description": "Equipamento que André trouxe dos Estados Unidos e costuma utilizar para estudar, programar e jogar.",
+      "spaces": 1
+    },
+    {
+      "name": "Câmera pequena",
+      "description": "Câmera compacta levada para registrar momentos da viagem.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "André nasceu no Brasil, mas passou boa parte da adolescência entre diferentes países por causa da família. Acostumou-se a mudanças, novas escolas e novos lugares, sem perder completamente sua ligação com o Brasil.\n\nDurante a adolescência, conheceu Gabriel. Os dois se tornaram amigos rapidamente. Gabriel gostava de planejar e pensar nas consequências; André preferia improvisar e resolver os problemas depois. Mesmo quando André se mudou para os Estados Unidos, a amizade continuou através de mensagens, chamadas e jogos.\n\nNos Estados Unidos, começou a estudar Engenharia de Software. Encontrou na programação uma área em que os problemas pareciam ter explicações claras: se algo não funcionava, existia uma causa. O mundo dos sistemas fazia sentido, mesmo quando as pessoas não faziam.\n\nLucas também permaneceu próximo. Os dois compartilhavam interesses por computadores, jogos e programação. Lucas gostava de entender como tudo funcionava; André preferia testar até descobrir o que acontecia. Juntos, frequentemente acabavam mexendo em coisas que provavelmente deveriam deixar quietas.\n\nCaio tornou-se outro parceiro de brincadeiras. Os dois provocavam os outros, aumentavam as piadas e raramente sabiam a hora de parar. Rafael frequentemente perdia a paciência com a dupla, enquanto Gabriel precisava interromper algumas de suas brincadeiras.\n\nBia era diferente. André gostava muito dela, mas nunca teve coragem de admitir diretamente. Respondia rapidamente às mensagens, aparecia quando ela precisava de ajuda e fingia não se importar quando Lucas passava muito tempo conversando com ela. Preferia acreditar que Bia não havia percebido seus sentimentos.\n\nPor morar nos Estados Unidos, André quase nunca conseguia participar dos encontros do grupo. Quando Gabriel anunciou a viagem para Vale do Remanso, decidiu que iria. Estava cansado de acompanhar tudo por chamadas de vídeo e queria finalmente estar junto dos amigos.\n\nNa noite anterior à viagem, preparou sua mala e colocou nela roupas, notebook, fones, carregadores, um controle e uma pequena câmera. Quando Gabriel perguntou se precisava levar tudo aquilo, respondeu simplesmente: porque podia.\n\nNa manhã seguinte, embarcou para o Brasil. Ao reencontrar os amigos, brincou com todos como se a distância nunca tivesse existido. Depois de meses longe, finalmente estavam juntos novamente.\n\nAndré entrou na viagem acreditando que tudo seria normal, seguro e explicável. Afinal, para ele, sempre existia uma explicação lógica. E ainda não fazia ideia do quanto essa certeza seria colocada à prova."
+}

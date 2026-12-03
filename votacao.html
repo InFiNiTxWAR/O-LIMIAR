@@ -1,0 +1,325 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="theme-color" content="#09090b" />
+  <meta name="description" content="O Limiar — Arquivo de personagens e votação dos sobreviventes." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <title>O LIMIAR — Personagens e Votação</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="/src/votacao.css" />
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+
+  <header class="voting-header">
+
+    <a href="./index.html" class="brand">
+      O LIMIAR
+    </a>
+
+    <span class="header-label">
+      ARQUIVO DE PERSONAGENS
+    </span>
+
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+
+  <main class="voting-container">
+
+    <!-- APRESENTAÇÃO -->
+
+    <section class="intro-section">
+
+      <span class="section-overline">
+        ANTES DO LIMIAR
+      </span>
+
+      <h1>
+        QUEM VOCÊ<br />
+        <span>VAI SER?</span>
+      </h1>
+
+      <p>
+        Dez histórias. Dez vidas diferentes.
+        Conheça cada personagem antes de fazer sua escolha.
+      </p>
+
+    </section>
+
+    <!-- GALERIA DE PERSONAGENS -->
+
+    <section class="characters-section">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-overline">
+            REGISTROS DISPONÍVEIS
+          </span>
+
+          <h2>PERSONAGENS</h2>
+        </div>
+
+        <span id="character-count">
+          CARREGANDO...
+        </span>
+
+      </div>
+
+      <div id="characters-grid" class="characters-grid">
+
+        <div class="loading-message">
+          CARREGANDO REGISTROS...
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTINUAÇÃO PARA VOTAÇÃO -->
+
+    <section class="selection-section">
+
+      <div class="selection-divider"></div>
+
+      <span class="section-overline">
+        SUA ESCOLHA
+      </span>
+
+      <h2>PRONTO PARA DECIDIR?</h2>
+
+      <p>
+        Agora que conhece os personagens, chegou a hora de escolher.
+      </p>
+
+      <button
+        id="continue-button"
+        class="continue-button"
+        type="button"
+      >
+        IR PARA VOTAÇÃO
+        <span>↓</span>
+      </button>
+
+    </section>
+
+    <!-- VOTAÇÃO -->
+
+    <section id="voting-section" class="voting-area">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-overline">
+            ESCOLHA SEU DESTINO
+          </span>
+
+          <h2>VOTAÇÃO</h2>
+        </div>
+
+        <span id="vote-progress">
+          0 / 6 VOTOS
+        </span>
+
+      </div>
+
+      <div class="voting-panel">
+
+        <label for="player-select">
+          QUEM ESTÁ VOTANDO?
+        </label>
+
+        <select id="player-select">
+          <option value="">
+            Selecione seu nome
+          </option>
+        </select>
+
+        <div class="selected-character-box">
+
+          <span class="section-overline">
+            PERSONAGEM ESCOLHIDO
+          </span>
+
+          <strong id="selected-character-display">
+            NENHUM PERSONAGEM SELECIONADO
+          </strong>
+
+        </div>
+
+        <p class="voting-instruction">
+          Clique em um personagem na galeria acima para selecioná-lo.
+          Depois, confirme seu voto.
+        </p>
+
+        <button
+          id="submit-vote"
+          class="action-button"
+          type="button"
+          disabled
+        >
+          CONFIRMAR VOTO
+        </button>
+
+        <p
+          id="vote-message"
+          class="feedback-message"
+          aria-live="polite"
+        ></p>
+
+      </div>
+
+      <!-- ACOMPANHAMENTO DOS VOTOS -->
+
+      <div class="votes-overview">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="section-overline">
+              ACOMPANHAMENTO
+            </span>
+
+            <h2>VOTOS REGISTRADOS</h2>
+          </div>
+
+        </div>
+
+        <div id="votes-list" class="votes-list">
+
+          <p class="empty-message">
+            Nenhum voto registrado ainda.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CONCLUSÃO DA VOTAÇÃO -->
+
+      <div class="conclude-area">
+
+        <button
+          id="conclude-voting"
+          class="action-button conclude-button"
+          type="button"
+          disabled
+        >
+          CONCLUIR VOTAÇÃO
+        </button>
+
+        <p
+          id="conclude-message"
+          class="feedback-message"
+        >
+          É necessário registrar os seis votos.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- PAINEL DO MESTRE -->
+
+    <section
+      id="master-section"
+      class="master-section hidden"
+    >
+
+      <div class="master-heading">
+
+        <span class="section-overline">
+          ACESSO DO MESTRE
+        </span>
+
+        <h2>DEFINIÇÃO DOS PERSONAGENS</h2>
+
+        <p>
+          Confira os votos e determine qual personagem ficará
+          definitivamente com cada jogador.
+        </p>
+
+      </div>
+
+      <div
+        id="master-assignments"
+        class="master-assignments"
+      ></div>
+
+      <button
+        id="confirm-assignments"
+        class="action-button"
+        type="button"
+      >
+        CONFIRMAR DISTRIBUIÇÃO
+      </button>
+
+      <p
+        id="assignment-message"
+        class="feedback-message"
+        aria-live="polite"
+      ></p>
+
+    </section>
+
+    <!-- RESULTADO FINAL -->
+
+    <section
+      id="final-section"
+      class="final-section hidden"
+    >
+
+      <span class="section-overline">
+        DISTRIBUIÇÃO CONCLUÍDA
+      </span>
+
+      <h2>
+        SEUS DESTINOS FORAM DEFINIDOS.
+      </h2>
+
+      <p>
+        A distribuição dos personagens foi confirmada.
+      </p>
+
+      <div
+        id="final-assignments"
+        class="final-assignments"
+      ></div>
+
+      <a
+        href="./index.html"
+        class="action-button return-button"
+      >
+        VOLTAR AO MENU DAS FICHAS →
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+
+  <footer class="voting-footer">
+
+    <span>O LIMIAR</span>
+
+    <span>NEM TODOS VÃO SOBREVIVER.</span>
+
+  </footer>
+
+  <script type="module" src="/src/votacao.js"></script>
+
+</body>
+</html>

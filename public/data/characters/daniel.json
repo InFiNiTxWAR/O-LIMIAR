@@ -1,0 +1,504 @@
+
+{
+  "id": "boss_daniel_001",
+  "name": "Daniel Viana",
+  "nickname": "A Voz",
+  "age": 27,
+
+  "identity": {
+    "course": null,
+    "university": null,
+    "archetype": "O Assassino",
+    "role": "Antagonista Principal",
+    "classification": "BOSS",
+    "visibility": "MESTRE",
+    "status": "Vivo",
+    "location": "Chácara Santa Helena",
+    "realIdentity": "Daniel Viana"
+  },
+
+  "images": {
+    "token": "/assets/characters/Daniel.png",
+    "maskedToken": "/assets/characters/daniel.png"
+  },
+
+  "appearance": {
+    "height": "1,82 m",
+    "body": "Magro, porém resistente.",
+    "hair": "Castanho-escuro, curto e desarrumado.",
+    "eyes": "Castanhos.",
+    "facialHair": "Barba curta e irregular.",
+    "details": [
+      "Olheiras profundas",
+      "Pele marcada pelo cansaço",
+      "Roupas escuras e simples",
+      "Botas resistentes",
+      "Luvas durante os ataques"
+    ],
+    "mask": {
+      "description": "Máscara branca, deformada e artesanal.",
+      "details": [
+        "Rachaduras",
+        "Manchas escuras",
+        "Marcas de desgaste",
+        "Formato irregular",
+        "Aberturas estreitas para os olhos",
+        "Expressão quase neutra"
+      ]
+    }
+  },
+
+  "personality": {
+    "summary": "Silencioso, paciente, observador e manipulador. Daniel acredita estar fazendo justiça pela morte do irmão, mas sua obsessão o transformou em um assassino.",
+    "traits": [
+      "Extremamente observador",
+      "Paciente",
+      "Calculista",
+      "Manipulador",
+      "Persistente",
+      "Violento quando necessário",
+      "Excessivamente confiante"
+    ]
+  },
+
+  "attributes": {
+    "for": 3,
+    "car": 2,
+    "agi": 3,
+    "vig": 3,
+    "int": 3,
+    "san": 2,
+    "total": 16
+  },
+
+  "resources": {
+    "health": {
+      "initial": 60,
+      "maximum": 60
+    },
+    "sanity": {
+      "initial": 20,
+      "maximum": 20
+    },
+    "energy": {
+      "initial": 20,
+      "maximum": 20
+    },
+    "extremeStamina": {
+      "initial": 12,
+      "maximum": 12
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "A Voz",
+    "description": "Daniel utiliza mensagens, gravações e informações pessoais para manipular os sobreviventes. Consegue imitar a voz de outras pessoas através de gravações e criar situações de desconfiança.",
+    "effect": "Pode enviar mensagens anônimas, criar falsas pistas, manipular a percepção dos personagens e separar psicologicamente o grupo. Essas ações são conduzidas pelo mestre e não exigem necessariamente um confronto direto."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Predador",
+      "description": "+2 em testes de perseguição e rastreamento. Daniel consegue acompanhar os movimentos dos sobreviventes e manter a pressão sobre seus alvos."
+    },
+    {
+      "name": "Olhar Atento",
+      "description": "+2 em testes de percepção para identificar movimentações, encontrar esconderijos e perceber alterações no ambiente."
+    },
+    {
+      "name": "Passos Silenciosos",
+      "description": "+2 em testes de furtividade quando o ambiente oferece condições favoráveis para uma aproximação silenciosa."
+    },
+    {
+      "name": "Conhecimento da Propriedade",
+      "description": "+2 em testes de orientação na Chácara Santa Helena, localização de rotas alternativas e manipulação ambiental."
+    },
+    {
+      "name": "Resistência Anormal",
+      "description": "+2 em testes de resistência física, para resistir a imobilizações, impactos e situações de esforço físico intenso."
+    },
+    {
+      "name": "Manipulador",
+      "description": "+2 em testes de intimidação, blefe e manipulação psicológica quando utiliza informações pessoais ou o medo dos sobreviventes."
+    }
+  ],
+
+  "abilities": [
+    {
+      "id": "observador",
+      "name": "Observador",
+      "type": "Passiva",
+      "description": "Daniel recebe vantagem ao tentar perceber movimentações, esconderijos ou mudanças no comportamento dos personagens."
+    },
+    {
+      "id": "silencioso",
+      "name": "Silencioso",
+      "type": "Passiva",
+      "description": "Pode se aproximar sem ser percebido quando o ambiente favorece sua aproximação."
+    },
+    {
+      "id": "cacador",
+      "name": "Caçador",
+      "type": "Rastreamento",
+      "description": "Consegue acompanhar rastros, identificar rotas utilizadas pelos jogadores e prever possíveis caminhos de fuga."
+    },
+    {
+      "id": "manipulador",
+      "name": "Manipulador",
+      "type": "Estratégica",
+      "description": "Utiliza informações pessoais e descobertas durante a sessão para colocar os personagens uns contra os outros."
+    },
+    {
+      "id": "persistente",
+      "name": "Persistente",
+      "type": "Passiva",
+      "description": "Quando escolhe um alvo, Daniel não abandona facilmente a perseguição."
+    },
+    {
+      "id": "conhecimento_chacara",
+      "name": "Conhecimento da Chácara",
+      "type": "Ambiental",
+      "description": "Conhece rotas, trilhas, galpão, estruturas abandonadas, instalações, pontos cegos, esconderijos, sistema de energia e caminhos alternativos."
+    }
+  ],
+
+  "boss": {
+    "classification": "Antagonista principal",
+    "threatLevel": "Extremo",
+    "movement": "Alto",
+    "resistance": "Muito alta",
+    "combatStyle": "Caçador estratégico",
+    "combatRole": "Perseguição, emboscada e combate direto",
+    "canRetreat": true,
+    "canAmbush": true,
+    "canManipulateEnvironment": true,
+
+    "combatRules": {
+      "damageModel": "Rolagem de dados por arma",
+      "notes": [
+        "O dano de cada arma deve ser rolado pelo mestre.",
+        "A faca de caça causa 2d6 de dano.",
+        "O machado causa 3d6 de dano.",
+        "A serra elétrica causa 4d6 de dano.",
+        "Os bônus de Daniel só se aplicam aos testes indicados.",
+        "Daniel não precisa atacar em todas as oportunidades.",
+        "O ambiente deve ser uma vantagem importante para o assassino.",
+        "Daniel pode recuar quando perder sua vantagem.",
+        "O mestre pode adaptar seu comportamento conforme a cena."
+      ]
+    },
+
+    "phases": [
+      {
+        "id": "phase_01",
+        "name": "O Observador",
+        "healthAbove": 25,
+        "description": "Daniel prioriza observar, manipular, apagar luzes, fechar passagens e separar os personagens.",
+        "behavior": [
+          "Evita confrontos prolongados.",
+          "Utiliza emboscadas.",
+          "Observa os jogadores antes de escolher um alvo.",
+          "Pode desaparecer antes de ser alcançado."
+        ]
+      },
+      {
+        "id": "phase_02",
+        "name": "O Caçador",
+        "healthAtOrBelow": 25,
+        "description": "Ferido ou pressionado, Daniel começa a agir de maneira mais agressiva.",
+        "behavior": [
+          "Prioriza alvos isolados.",
+          "Utiliza armas mais pesadas.",
+          "Tenta impedir rotas de fuga.",
+          "Demonstra menos paciência."
+        ]
+      },
+      {
+        "id": "phase_03",
+        "name": "A Última Verdade",
+        "healthAtOrBelow": 10,
+        "description": "Daniel está próximo de ser derrotado. Sua obsessão por Lucas passa a dominar suas decisões.",
+        "behavior": [
+          "Pode abandonar estratégias para confrontar diretamente os jogadores.",
+          "Torna-se mais impulsivo.",
+          "Pode interromper um ataque diante de uma confissão verdadeira.",
+          "Sua obsessão pode ser explorada pelos personagens."
+        ]
+      }
+    ]
+  },
+
+  "weapons": [
+    {
+      "id": "faca_caca",
+      "name": "Faca de Caça",
+      "category": "Cortante",
+      "damage": "2d6",
+      "damageType": "Cortante",
+      "range": "Corpo a corpo",
+      "description": "Arma compacta e fácil de esconder. Ideal para ataques rápidos e aproximações discretas.",
+      "advantages": [
+        "Fácil de transportar",
+        "Ataque rápido",
+        "Pode ser utilizada em espaços apertados",
+        "Não denuncia a localização de Daniel pelo ruído"
+      ],
+      "limitations": [
+        "Alcance muito curto",
+        "Dano inferior ao das armas pesadas"
+      ],
+      "equipped": true
+    },
+    {
+      "id": "machado",
+      "name": "Machado",
+      "category": "Cortante pesado",
+      "damage": "3d6",
+      "damageType": "Cortante",
+      "range": "Corpo a corpo",
+      "description": "Arma pesada utilizada para golpes violentos. Daniel a utiliza quando deseja encerrar um confronto rapidamente.",
+      "advantages": [
+        "Dano elevado",
+        "Pode danificar portas e obstáculos",
+        "Grande impacto psicológico"
+      ],
+      "limitations": [
+        "Ataque mais lento",
+        "Difícil de utilizar em corredores estreitos",
+        "Pode deixar Daniel vulnerável após um golpe"
+      ],
+      "equipped": false
+    },
+    {
+      "id": "serra_eletrica",
+      "name": "Serra Elétrica",
+      "category": "Arma pesada",
+      "damage": "4d6",
+      "damageType": "Cortante",
+      "range": "Corpo a corpo",
+      "description": "Arma extremamente ameaçadora, utilizada principalmente em confrontos finais. Seu barulho transforma qualquer aparição em um aviso de perigo.",
+      "advantages": [
+        "Maior dano do arsenal",
+        "Grande impacto psicológico",
+        "Pode destruir obstáculos leves"
+      ],
+      "limitations": [
+        "Produz muito barulho",
+        "Dificulta aproximações furtivas",
+        "É pesada e pouco prática",
+        "Pode falhar ou ficar sem combustível"
+      ],
+      "special": {
+        "name": "Ruído Ensurdecedor",
+        "description": "Quando ligada, sua presença pode denunciar a localização de Daniel e alertar personagens próximos."
+      },
+      "equipped": false
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Faca de Caça",
+      "description": "Arma principal de Daniel, compacta e utilizada em ataques rápidos.",
+      "spaces": 1
+    },
+    {
+      "name": "Lanterna Tática",
+      "description": "Lanterna resistente utilizada para iluminar ambientes escuros.",
+      "spaces": 1
+    },
+    {
+      "name": "Rádio Comunicador",
+      "description": "Equipamento utilizado para comunicação e monitoramento.",
+      "spaces": 1
+    },
+    {
+      "name": "Celular Descartável",
+      "description": "Utilizado para enviar mensagens anônimas e manipular os sobreviventes.",
+      "spaces": 1
+    },
+    {
+      "name": "Luvas Resistentes",
+      "description": "Luvas utilizadas durante suas ações e ataques.",
+      "spaces": 1
+    },
+    {
+      "name": "Câmera Antiga",
+      "description": "Equipamento relacionado aos registros e acontecimentos da propriedade.",
+      "spaces": 1
+    },
+    {
+      "name": "Gravador de Voz",
+      "description": "Utilizado para armazenar e reproduzir gravações.",
+      "spaces": 1
+    },
+    {
+      "name": "Chaves da Propriedade",
+      "description": "Conjunto de chaves que permite acessar diferentes estruturas da chácara.",
+      "spaces": 1
+    },
+    {
+      "name": "Kit de Ferramentas",
+      "description": "Ferramentas utilizadas para reparos e manipulação de estruturas.",
+      "spaces": 1
+    },
+    {
+      "name": "Máscara Artesanal",
+      "description": "Máscara branca utilizada para esconder sua identidade.",
+      "spaces": 1
+    },
+    {
+      "name": "Mochila Discreta",
+      "description": "Mochila utilizada para transportar seus equipamentos.",
+      "spaces": 1
+    },
+    {
+      "name": "Pilhas Sobressalentes",
+      "description": "Duas pilhas adicionais para equipamentos eletrônicos.",
+      "spaces": 2
+    },
+    {
+      "name": "Fita Isolante",
+      "description": "Material utilizado para pequenos reparos e manipulações.",
+      "spaces": 1
+    }
+  ],
+
+  "armory": [
+    {
+      "id": "arm_01",
+      "name": "Machado",
+      "weaponId": "machado",
+      "location": "Definir pelo mestre",
+      "description": "Arma pesada que pode ser encontrada em um ponto estratégico da propriedade."
+    },
+    {
+      "id": "arm_02",
+      "name": "Serra Elétrica",
+      "weaponId": "serra_eletrica",
+      "location": "Definir pelo mestre",
+      "description": "Arma de alto impacto reservada para uma aparição mais ameaçadora."
+    }
+  ],
+
+  "tactics": {
+    "preferredSequence": [
+      "Observar",
+      "Manipular",
+      "Isolar",
+      "Perseguir",
+      "Confrontar",
+      "Matar"
+    ],
+    "priorities": [
+      "Separar o grupo.",
+      "Eliminar rotas de fuga.",
+      "Criar confusão.",
+      "Escolher um alvo.",
+      "Perseguir.",
+      "Recuar se perder vantagem.",
+      "Voltar posteriormente."
+    ],
+    "environmentalActions": [
+      "Apagar luzes.",
+      "Fechar portas.",
+      "Criar falsas pistas.",
+      "Enviar mensagens.",
+      "Utilizar gravações de voz.",
+      "Separar membros do grupo.",
+      "Observar escondido.",
+      "Utilizar caminhos alternativos."
+    ]
+  },
+
+  "weaknesses": [
+    {
+      "id": "obsessao",
+      "name": "Obsessão",
+      "description": "Daniel pode colocar sua vingança acima da própria segurança.",
+      "exploitation": "Pode cometer erros quando sua busca por justiça é contrariada."
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "description": "Qualquer coisa relacionada ao irmão pode afetar seu julgamento.",
+      "exploitation": "Objetos, gravações e lembranças de Lucas podem desestabilizá-lo."
+    },
+    {
+      "id": "confissoes",
+      "name": "Confissões",
+      "description": "Daniel quer ouvir a verdade diretamente das pessoas.",
+      "exploitation": "Uma confissão verdadeira pode interromper temporariamente um ataque."
+    },
+    {
+      "id": "excesso_confianca",
+      "name": "Excesso de Confiança",
+      "description": "Depois de dez anos planejando tudo, Daniel acredita conhecer a propriedade e os jogadores melhor do que eles mesmos.",
+      "exploitation": "Planos inesperados podem surpreendê-lo."
+    }
+  ],
+
+  "secrets": {
+    "masterOnly": true,
+    "trueIdentity": "Daniel Viana, irmão mais velho de Lucas Viana.",
+    "revelation": "Daniel é o responsável pelos acontecimentos da noite. Os jogadores inicialmente conhecem apenas o homem mascarado e a identidade de A Voz.",
+    "lucasTruth": "Lucas morreu na Chácara Santa Helena há dez anos. Gabriel Monteiro o empurrou durante uma discussão. Os demais envolvidos ajudaram a esconder o corpo e sustentaram a mentira de seu desaparecimento.",
+    "recording": "Uma gravação antiga feita por Matheus Rocha registra parte da discussão entre Lucas e Gabriel. Essa gravação foi a pista definitiva que levou Daniel à verdade.",
+    "theVoice": "Daniel é responsável pelas mensagens de A Voz e utiliza gravações e informações para manipular os sobreviventes.",
+    "manipulatedCharacter": {
+      "character": null,
+      "knowsTheTruth": false,
+      "description": "Um dos protagonistas é manipulado secretamente por Daniel. O personagem não sabe que Daniel é o assassino.",
+      "possibleTasks": [
+        "Mover objetos.",
+        "Passar informações.",
+        "Separar o grupo.",
+        "Abrir portas.",
+        "Criar suspeitas.",
+        "Executar pequenas tarefas."
+      ]
+    }
+  },
+
+  "motivation": {
+    "mainObjective": "Fazer a verdade sobre a morte de Lucas ser conhecida.",
+    "secondaryObjective": "Forçar os envolvidos a confessarem.",
+    "greatestFear": "Descobrir que toda a sua vingança não trouxe justiça nenhuma.",
+    "obsession": "Lucas Viana.",
+    "contradiction": "Daniel acredita estar corrigindo uma injustiça enquanto cria novas vítimas."
+  },
+
+  "conditions": [],
+
+  "biography": {
+    "summary": "Daniel Viana tinha 17 anos quando seu irmão mais novo, Lucas, morreu na Chácara Santa Helena. Durante dez anos, investigou o desaparecimento até encontrar uma gravação antiga feita por Matheus Rocha. Ao descobrir que Lucas havia sido empurrado por Gabriel Monteiro e que os demais envolvidos esconderam a verdade, Daniel decidiu voltar à chácara. Sua busca por justiça se transformou em vingança.",
+    "quote": "Eu só queria que alguém dissesse a verdade.",
+    "belief": "Monstros matam porque querem. Eu mato porque eles escolheram mentir.",
+    "finalTruth": "Daniel estava certo sobre a mentira. Mas estava errado sobre o que fazer com a verdade."
+  },
+
+  "masterNotes": {
+    "visibility": "Somente mestre",
+    "important": [
+      "Daniel não deve ser tratado como um inimigo comum.",
+      "Sua principal vantagem é o ambiente.",
+      "Ele não precisa aparecer para iniciar uma perseguição.",
+      "Não é necessário que vença todas as perseguições.",
+      "Se os jogadores escaparem, Daniel pode desaparecer e retornar depois.",
+      "A revelação de sua identidade deve respeitar o ritmo da sessão.",
+      "Os bônus de Boss devem ser aplicados somente aos testes indicados.",
+      "A serra elétrica deve ser utilizada com cuidado por causa de seu alto potencial de dano."
+    ],
+    "balance": [
+      "Faca de Caça: 2d6 de dano.",
+      "Machado: 3d6 de dano.",
+      "Serra Elétrica: 4d6 de dano.",
+      "Vida inicial: 60 PV.",
+      "Sanidade inicial: 20.",
+      "Energia inicial: 20.",
+      "Fôlego Extremo inicial: 12.",
+      "Os danos são rolados pelo mestre.",
+      "As três fases são determinadas pela vida restante."
+    ]
+  }
+}

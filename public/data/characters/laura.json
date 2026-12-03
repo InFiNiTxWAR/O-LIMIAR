@@ -1,0 +1,158 @@
+
+{
+  "id": "char_008",
+  "name": "Laura Campos",
+  "nickname": "Laura",
+  "age": 21,
+
+  "identity": {
+    "course": "Artes Cênicas",
+    "university": "USP",
+    "archetype": "A Intensa",
+    "role": "Emoção / Relações",
+    "quote": "Eu prefiro sentir demais do que fingir que não sinto nada.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Laura.png"
+  },
+
+  "appearance": {
+    "height": "1,70 m",
+    "body": "Corpo esguio e presença bastante expressiva. Mesmo parada, costuma chamar atenção por sua linguagem corporal.",
+    "hair": "Castanho-avermelhado, ondulado e volumoso, geralmente solto.",
+    "eyes": "Castanhos claros e muito expressivos.",
+    "skin": "Clara, com algumas pequenas sardas no rosto.",
+    "details": "Expressões marcantes, gestos espontâneos e linguagem corporal intensa. Dificilmente consegue esconder o que está sentindo.",
+    "clothing": "Camisetas largas, saias, calças de cintura alta, jaquetas e acessórios coloridos. Gosta de usar anéis, pulseiras e brincos."
+  },
+
+  "personality": {
+    "summary": "Laura é impossível de ignorar. Fala com as mãos, ri alto, abraça as pessoas quando está feliz e não sabe esconder quando está irritada. Tudo nela parece acontecer com intensidade. Quando gosta, gosta muito; quando ama, protege; quando fica com raiva, não consegue simplesmente fingir que está tudo bem. É extremamente ligada às pessoas que ama e pode tomar decisões impulsivas quando alguém próximo está em perigo. Sente antes de pensar e muitas vezes age antes de entender completamente o que está acontecendo. Por trás de toda essa energia existe alguém que tem medo de perder as pessoas, principalmente quando sente que está sendo deixada de lado.",
+    "traits": [
+      "Emocional",
+      "Espontânea",
+      "Expressiva",
+      "Impulsiva",
+      "Protetora"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 0,
+      "justification": "Laura gosta de Gabriel, mas se incomoda com a proximidade dele e Helena. Percebe que existe algo diferente entre os dois e não sabe exatamente como lidar com isso."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 3,
+      "justification": "São melhores amigas. Laura conhece Helena profundamente e percebe coisas que ela tenta esconder. Apesar das diferenças, existe muita confiança entre as duas."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 0,
+      "justification": "Possuem uma relação pouco definida. Laura percebe o interesse de Lucas e Bia, mas não possui uma proximidade especial com ele."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 3,
+      "justification": "São namorados há aproximadamente oito meses. Rafael demonstra carinho protegendo, enquanto Laura demonstra carinho estando perto e conversando. Apesar das diferenças, possuem uma relação muito próxima."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 3,
+      "justification": "São melhores amigas. Bia é uma das poucas pessoas que consegue fazer Laura parar e pensar, enquanto Laura percebe quando Bia está realmente preocupada."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": 0,
+      "justification": "Possuem uma relação pouco definida. Laura convive com Caio dentro do grupo, mas não existe proximidade ou conflito especialmente estabelecido."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": -2,
+      "justification": "Já foram muito próximos, mas uma discussão séria mudou a relação. Laura sentiu que Miguel escondia algo dela e insistiu em descobrir. Os dois trocaram palavras que não deveriam e nunca conseguiram recuperar completamente a proximidade anterior."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 0,
+      "justification": "Possuem uma relação pouco definida. Convivem normalmente dentro do grupo, sem proximidade ou conflitos marcantes."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 0,
+      "justification": "Possuem uma relação pouco definida. Mantêm uma convivência comum dentro do grupo."
+    }
+  ],
+
+  "attributes": {
+    "for": 1,
+    "car": 3,
+    "agi": 2,
+    "vig": 1,
+    "int": 0,
+    "san": 1,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 10,
+      "maximum": 10
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Laços Emocionais",
+    "description": "Laura reage intensamente ao sofrimento das pessoas próximas e consegue oferecer apoio emocional em momentos difíceis.",
+    "effect": "Uma vez por cena, quando um aliado próximo estiver ferido ou emocionalmente abalado, Laura pode ajudá-lo a recuperar 1 ponto de Sanidade."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Artes Cênicas",
+      "description": "+1 em testes de Carisma envolvendo atuação, mentira, expressão emocional ou disfarce."
+    },
+    {
+      "name": "Performance",
+      "description": "Pode imitar uma voz, comportamento ou reação que tenha observado anteriormente, desde que seja plausível."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação, mensagens e registros pessoais.",
+      "spaces": 1
+    },
+    {
+      "name": "Nécessaire",
+      "description": "Contém itens básicos de higiene e cuidados pessoais.",
+      "spaces": 1
+    },
+    {
+      "name": "Garrafa de água",
+      "description": "Garrafa reutilizável levada para a viagem.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Laura Campos tem 21 anos e cursa Artes Cênicas na USP. Cresceu em São Paulo, em uma família que sempre teve muita influência artística. Desde criança gostava de música, teatro, filmes e histórias. Não conseguia simplesmente assistir a uma cena sem imaginar o que os personagens estavam sentindo. Na escola, era a garota que participava de apresentações, peças, festivais e qualquer coisa que envolvesse palco. Quando decidiu entrar na USP, em 2024, não houve muita surpresa. Laura queria viver histórias, não apenas assistir.\n\nNa universidade, conheceu pessoas completamente diferentes dela. Bia foi uma das primeiras. As duas se aproximaram rapidamente: Bia era curiosa e observadora, enquanto Laura era emocional e espontânea. Bia fazia perguntas, Laura contava tudo. Quando perceberam, já eram melhores amigas. Laura é uma das poucas pessoas que sabe quando Bia está realmente preocupada, e Bia é uma das poucas que consegue fazer Laura parar e pensar.\n\nFoi também Bia quem percebeu primeiro o interesse de Laura por Lucas. Laura achava a situação engraçada, principalmente porque Lucas parecia incapaz de perceber o que estava acontecendo. Apesar disso, os dois nunca desenvolveram uma relação especialmente próxima.\n\nRafael veio depois. No começo, Laura achava que ele era barulhento demais, enquanto Rafael achava que ela falava demais. Os dois estavam certos. Mesmo assim, funcionou. Começaram a sair e, quando perceberam, estavam juntos. Já fazia aproximadamente oito meses. Rafael demonstrava carinho protegendo, enquanto Laura demonstrava carinho estando perto. Ele queria resolver os problemas; ela queria conversar sobre eles. Laura sabia que Rafael podia perder a cabeça facilmente e, muitas vezes, era ela quem tentava acalmá-lo. Mas existia uma coisa que ela nunca conseguia controlar tão bem: o ciúme.\n\nGabriel e Helena eram um exemplo disso. Laura gostava muito dos dois, mas conhecia Helena bem demais para não perceber o que estava acontecendo. Os dois tinham uma proximidade diferente, com olhares demorados, conversas particulares e mensagens tarde da noite. Laura percebeu antes deles e começou a se incomodar. Não porque achasse que Gabriel fosse uma pessoa ruim ou acreditasse que Helena estivesse fazendo alguma coisa errada, mas porque sentia que alguma coisa estava mudando. Às vezes fazia comentários sobre os dois, mas preferia não começar uma discussão.\n\nMiguel era outra história. Os dois já tinham sido muito próximos, mas uma discussão séria mudou isso. Laura sentiu que Miguel estava escondendo alguma coisa dela. Ele se recusou a falar, ela insistiu e a discussão ficou cada vez pior. Laura disse coisas que não deveria, Miguel também. Depois disso, nunca voltaram a ser exatamente como antes. Ainda conseguiam conversar e faziam parte do mesmo grupo, mas existia uma distância e uma questão não resolvida. Laura não sabia se queria descobrir o que Miguel escondia. Parte dela tinha medo da resposta.\n\nQuando Gabriel começou a organizar a viagem para Vale do Remanso, Laura aceitou quase imediatamente. A ideia de passar alguns dias com os amigos parecia perfeita. Queria piscina, música, ficar acordada até tarde conversando e simplesmente ter todo mundo perto novamente. Na noite anterior, começou a arrumar a mala e acabou colocando roupas, sapatos e produtos demais. Bia brincou que ela estava levando coisas para um mês, mas Laura respondeu que nunca se sabe o que pode precisar.\n\nPouco depois, Rafael perguntou se ela iria dormir. Laura ainda estava arrumando as coisas, mesmo depois de duas horas. Antes de dormir, recebeu uma última mensagem de Bia dizendo que o dia seguinte seria bom. Laura concordou, mas ficou alguns segundos olhando para a tela. Realmente esperava que fosse.\n\nNa manhã seguinte, saiu de casa com uma mala e uma mochila. Chegou ao ponto combinado e encontrou Rafael primeiro. Correu até ele e o abraçou. Bia apareceu logo depois, e as duas começaram a conversar imediatamente. Gabriel estava organizando os carros e Helena estava próxima dele. Laura observou os dois e sentiu novamente aquela impressão de que alguma coisa estava acontecendo. Mais adiante, Miguel conversava com Lucas. Seus olhos se encontraram por alguns segundos, mas nenhum dos dois disse nada.\n\nCaio apareceu fazendo uma piada e Rafael começou a reclamar. Laura segurou o braço do namorado e pediu que não começasse uma discussão. Ele insistiu que Caio havia começado, mas acabou respirando fundo e cedendo. Era exatamente por isso que funcionavam: ela conseguia segurá-lo, pelo menos às vezes.\n\nQuando Gabriel chamou todos para partir, Laura olhou ao redor. Bia, Rafael, Lucas, Miguel, Helena, Gabriel, Caio, André e Marina. Todos juntos. Por um momento, sentiu uma felicidade genuína, aquela sensação de estar exatamente onde deveria estar. Pegou sua mochila, caminhou até o carro e segurou a mão de Rafael. Antes de entrar, olhou novamente para Helena e Gabriel, que ainda conversavam. Respirou fundo. Não era hora de pensar nisso. Era só uma viagem, só alguns dias, só amigos. Sem saber o que estava por vir, entrou no carro."
+}

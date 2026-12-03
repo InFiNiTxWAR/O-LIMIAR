@@ -1,0 +1,158 @@
+
+{
+  "id": "char_002",
+  "name": "Helena Almeida",
+  "nickname": "Helena",
+  "age": 20,
+
+  "identity": {
+    "course": "Psicologia",
+    "university": "USP",
+    "archetype": "A Observadora",
+    "role": "Leitora de pessoas",
+    "quote": "As pessoas sempre dizem a verdade. Só não percebem quando estão dizendo.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Helena.png"
+  },
+
+  "appearance": {
+    "height": "1,67 m",
+    "body": "Corpo esguio e aparência delicada, mas não frágil.",
+    "hair": "Castanho-escuro, longo, geralmente solto ou preso de maneira despretensiosa.",
+    "eyes": "Castanhos, grandes e atentos.",
+    "skin": "Clara.",
+    "details": "Traços suaves e expressão naturalmente tranquila. Costuma parecer que está analisando o ambiente mesmo quando está quieta.",
+    "clothing": "Blusas, cardigãs, calças largas, jeans e tênis. Usa poucos acessórios, normalmente um colar ou brincos pequenos."
+  },
+
+  "personality": {
+    "summary": "Inteligente, empática e extremamente perceptiva. Helena presta atenção nos pequenos detalhes do comportamento das pessoas, percebendo mudanças na voz, expressões e atitudes. Costuma identificar quando alguém está escondendo alguma coisa, mesmo que não diga nada.",
+    "traits": [
+      "Observadora",
+      "Empática",
+      "Inteligente",
+      "Perceptiva",
+      "Questionadora"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 2,
+      "justification": "Existe uma tensão romântica entre os dois. Helena sabe que gosta de Gabriel e percebe que o sentimento é correspondido, mas nenhum dos dois admite."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 1,
+      "justification": "Helena respeita a inteligência e o raciocínio de Lucas, embora os dois não tenham uma relação especialmente próxima."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 1,
+      "justification": "Possuem uma boa convivência dentro do grupo. Rafael percebe a proximidade entre Helena e Gabriel."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 2,
+      "justification": "Possuem uma boa amizade. Bia percebe a tensão entre Helena e Gabriel e acompanha de perto a situação."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -2,
+      "justification": "São ex-namorados. O término deixou questões mal resolvidas, e Helena percebe que Caio ainda não superou completamente a relação."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 3,
+      "justification": "Possuem uma amizade muito próxima. Helena confia em Miguel e consegue conversar com ele sobre assuntos que não costuma compartilhar com outras pessoas."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 3,
+      "justification": "Laura é sua melhor amiga. As duas possuem personalidades diferentes, mas confiam muito uma na outra."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 1,
+      "justification": "Mantêm uma convivência amigável dentro do grupo, sem uma proximidade particularmente profunda."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 2,
+      "justification": "As duas construíram uma amizade na USP e possuem uma boa relação."
+    }
+  ],
+
+  "attributes": {
+    "for": 0,
+    "car": 2,
+    "agi": 1,
+    "vig": 1,
+    "int": 3,
+    "san": 1,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 10,
+      "maximum": 10
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Leitura Humana",
+    "description": "Helena é extremamente perceptiva em relação ao comportamento das pessoas.",
+    "effect": "Durante uma conversa, Helena pode perguntar ao Mestre se uma pessoa demonstra sinais de medo, mentira, culpa, nervosismo, ansiedade ou intenção de esconder alguma coisa. O Mestre responde de acordo com aquilo que Helena consegue perceber."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Psicologia",
+      "description": "+1 em testes de Intelecto ou Sanidade para identificar emoções, comportamento ou manipulação."
+    },
+    {
+      "name": "Análise Comportamental",
+      "description": "Pode observar alguém por alguns instantes e perguntar ao Mestre qual emoção parece estar predominando naquela pessoa."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação, mapas e mensagens do grupo.",
+      "spaces": 1
+    },
+    {
+      "name": "Carregador",
+      "description": "Carregador pessoal levado para a viagem.",
+      "spaces": 1
+    },
+    {
+      "name": "Fones de ouvido",
+      "description": "Utilizados para ouvir música e se distrair durante a viagem.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Helena Almeida tem 20 anos e cursa Psicologia na USP. Nascida em São Paulo, cresceu na Zona Oeste, filha de uma professora e de um funcionário público. Desde pequena demonstrava curiosidade sobre as pessoas, fazendo perguntas e observando comportamentos que passavam despercebidos pelos outros. Na escola, não precisava ser a mais popular para saber o que acontecia ao seu redor. Percebia quem estava apaixonado, quem estava brigado e, principalmente, quem estava escondendo alguma coisa.\n\nEm 2025, entrou na USP para cursar Psicologia. Foi na universidade que começou a construir o grupo de amigos que, um ano depois, viajaria para Vale do Remanso. Gabriel foi uma das primeiras pessoas de quem se aproximou. Os dois eram diferentes: ele falava e tomava decisões, enquanto ela observava e questionava. Com o tempo, a amizade se transformou em algo mais. Vieram conversas longas, cafés depois da aula e mensagens durante a madrugada. Helena percebeu primeiro que estava apaixonada e também percebeu que Gabriel sentia o mesmo. Apesar disso, nenhum dos dois teve coragem de admitir.\n\nAntes de Gabriel, Helena teve um relacionamento com Caio. Eles começaram a ficar durante o primeiro ano da faculdade. No início, a espontaneidade dele a fazia rir, mas as brincadeiras constantes e a dificuldade de levar as coisas a sério desgastaram a relação. O término não envolveu uma grande traição ou uma cena dramática, apenas a percepção de que Helena estava tentando sustentar sozinha algo que já não funcionava. Caio nunca aceitou completamente o fim, e a aproximação entre ela e Gabriel tornou tudo ainda mais complicado.\n\nEntre suas amizades, Miguel ocupa um lugar especial. Os dois se aproximaram através de Lucas e desenvolveram uma amizade baseada em conversas sinceras, confiança e silêncio confortável. Laura se tornou sua melhor amiga: apesar de serem diferentes, uma encontra na outra aquilo que precisa. Helena também mantém uma boa relação com Bia e Marina, construindo amizades durante a vida universitária.\n\nCom o tempo, Helena percebeu que o grupo não era tão unido quanto parecia. Sabia das rivalidades entre Rafael e Caio, das discussões de Lucas, das inseguranças escondidas por Laura e das coisas que Miguel guardava para si. Também percebia quando Gabriel fingia estar bem, assumia responsabilidades demais ou escondia preocupações. Talvez por isso gostasse tanto dele.\n\nQuando surgiu a ideia de viajar para Vale do Remanso, no Paraná, Helena inicialmente não queria ir. Não gostava da ideia de passar vários dias presa em uma casa com tantas pessoas, principalmente sabendo que Caio estaria lá. Laura e Bia insistiram, Rafael confirmou e Gabriel começou a organizar tudo. No final, Helena aceitou, imaginando que alguns dias longe da faculdade e da rotina poderiam fazer bem.\n\nNa noite anterior à viagem, recebeu uma mensagem de Gabriel perguntando se realmente iria. Os dois trocaram algumas mensagens simples, mas Helena ficou pensando no que gostaria de dizer e nunca teve coragem de escrever. Na manhã seguinte, separou roupas, carregadores e fones de ouvido, conferiu o endereço da chácara e recebeu dezenas de mensagens no grupo. Antes de sair, esqueceu o carregador e precisou voltar ao quarto. Depois, encontrou os amigos no ponto combinado. Observou Gabriel conversando com Caio, Rafael rindo, Bia mexendo no celular, Miguel mais afastado e Laura chegando. Tudo parecia normal. Helena respirou fundo, abriu a porta do carro e entrou, sem saber que aquela seria a última vez naquela semana em que todos estariam juntos sem medo."
+}

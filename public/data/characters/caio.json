@@ -1,0 +1,158 @@
+
+{
+  "id": "char_006",
+  "name": "Caio Mendes",
+  "nickname": "Caio",
+  "age": 20,
+
+  "identity": {
+    "course": "Direito",
+    "university": "USP — Intercâmbio universitário",
+    "archetype": "O Provocador",
+    "role": "Conflito / Pressão Social",
+    "quote": "Se eu consigo fazer você perder a cabeça, então provavelmente já ganhei.",
+    "origin": "Espanha"
+  },
+
+  "images": {
+    "token": "/assets/characters/Caio.png"
+  },
+
+  "appearance": {
+    "height": "1,80 m",
+    "body": "Corpo definido, mas sem aparência excessivamente atlética.",
+    "hair": "Castanho-escuro, levemente ondulado e geralmente penteado para trás.",
+    "eyes": "Verdes-amarronzados.",
+    "skin": "Clara.",
+    "details": "Barba curta começando a aparecer, sorriso provocador e expressão frequentemente debochada.",
+    "clothing": "Camisas abertas sobre camisetas, calças escuras e tênis ou botas. Costuma usar acessórios discretos e um colar fino."
+  },
+
+  "personality": {
+    "summary": "Carismático, engraçado e provocador. Caio gosta de testar os limites das pessoas, fazer comentários inconvenientes e transformar situações sérias em brincadeiras. Usa o humor e a provocação para esconder inseguranças e evitar demonstrar vulnerabilidade. Não gosta de se sentir excluído, ignorado ou em posição de fraqueza.",
+    "traits": [
+      "Provocador",
+      "Carismático",
+      "Irônico",
+      "Impulsivo",
+      "Inseguro"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": -1,
+      "justification": "Caio costuma provocar Gabriel e questionar suas decisões. Enxerga nele alguém que tenta controlar o grupo e não perde a oportunidade de desafiar sua liderança."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": -3,
+      "justification": "São ex-namorados. O relacionamento terminou, mas Caio nunca superou completamente a separação. A aproximação entre Helena e Gabriel incomoda ainda mais Caio."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": -2,
+      "justification": "Os dois possuem uma rivalidade marcada por provocações e discussões. Caio costuma irritar Lucas, enquanto Lucas não tem paciência para suas brincadeiras."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": -3,
+      "justification": "Existe uma hostilidade intensa entre os dois. As provocações de Caio frequentemente ultrapassam os limites de Rafael, e os dois já quase chegaram às vias de fato."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": -1,
+      "justification": "Bia não confia completamente em Caio e costuma desconfiar de suas intenções. Ele sabe disso e, às vezes, parece se divertir com a desconfiança dela."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": -1,
+      "justification": "Miguel não confia completamente em Caio. Apesar de conseguirem conviver, existe uma distância entre os dois."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 0,
+      "justification": "Não possuem uma relação especialmente próxima ou conflituosa. Mantêm uma convivência comum dentro do grupo."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 2,
+      "justification": "Os dois se dão bem e costumam ser parceiros nas brincadeiras. André acompanha parte das provocações de Caio, tornando a convivência entre eles mais descontraída."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": -2,
+      "justification": "Marina desaprova o comportamento de Caio e não gosta da maneira como ele provoca e trata algumas pessoas do grupo."
+    }
+  ],
+
+  "attributes": {
+    "for": 1,
+    "car": 3,
+    "agi": 2,
+    "vig": 1,
+    "int": 1,
+    "san": 0,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 5,
+      "maximum": 5
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Provocação",
+    "description": "Caio sabe como atingir os pontos fracos das pessoas e provocar reações emocionais.",
+    "effect": "Uma vez por cena, Caio pode provocar alguém para tentar fazê-lo perder o controle, revelar alguma informação, agir impulsivamente ou demonstrar uma reação emocional. O resultado depende da situação e da avaliação do Mestre."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Direito",
+      "description": "+1 em testes de Carisma envolvendo argumentação, pressão, negociação ou confronto verbal."
+    },
+    {
+      "name": "Interrogatório",
+      "description": "Pode conduzir uma conversa de pressão com alguém e perguntar ao Mestre uma questão específica sobre uma contradição percebida em um depoimento."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Utilizado para comunicação, mensagens e acesso à internet.",
+      "spaces": 1
+    },
+    {
+      "name": "Carteira",
+      "description": "Contém documentos pessoais, cartões e dinheiro.",
+      "spaces": 1
+    },
+    {
+      "name": "Fones de ouvido",
+      "description": "Utilizados para ouvir música e se distrair durante a viagem.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Caio Mendes tem 20 anos e estuda Direito na USP, onde chegou por meio de um intercâmbio universitário. Nascido na Espanha, cresceu em um ambiente no qual aprendeu a usar o humor e a confiança como formas de se relacionar com as pessoas. É comunicativo, carismático e dificilmente deixa uma conversa passar sem fazer algum comentário. Gosta de provocar, testar limites e observar como as pessoas reagem. Para Caio, conseguir tirar alguém do sério pode ser tão divertido quanto vencer uma discussão.\n\nApesar da personalidade extrovertida, Caio esconde inseguranças que raramente admite. Não gosta de ser ignorado, deixado de lado ou tratado como alguém sem importância. Por isso, frequentemente transforma situações desconfortáveis em piadas e utiliza provocações para evitar conversas mais profundas. Quando sente que está perdendo espaço ou controle, pode acabar ultrapassando limites.\n\nNa universidade, Caio conheceu pessoas que acabariam fazendo parte de seu círculo social. Sua relação com Gabriel nunca foi especialmente tranquila. Caio costuma questionar suas decisões e provocar sua postura de liderança, principalmente quando percebe que Gabriel está tentando organizar ou controlar o grupo. Com Lucas, desenvolveu uma rivalidade marcada por discussões e diferenças de personalidade. Enquanto Lucas prefere a lógica e a objetividade, Caio gosta de testar sua paciência com comentários irônicos.\n\nSua relação com Rafael é ainda pior. As provocações entre os dois já ultrapassaram o limite das brincadeiras e quase terminaram em uma briga física. Rafael não tolera o comportamento de Caio, e Caio parece não conseguir evitar provocá-lo. Bia também mantém certa desconfiança em relação a ele, enquanto Miguel prefere manter uma distância cautelosa. Marina desaprova suas atitudes e não esconde sua insatisfação quando ele passa dos limites.\n\nAndré é uma das poucas pessoas com quem Caio consegue manter uma convivência mais descontraída. Os dois costumam compartilhar brincadeiras e comentários, embora nem sempre levem as situações a sério. Com Laura, sua relação é mais distante e sem grandes conflitos.\n\nUma das relações mais complicadas de Caio é com Helena. Os dois começaram a namorar durante o primeiro ano da faculdade. No início, a espontaneidade e o humor de Caio aproximaram os dois, mas, com o tempo, as diferenças começaram a pesar. Helena passou a se incomodar com a dificuldade dele de levar determinadas situações a sério, enquanto Caio sentia que ela estava cada vez mais distante. O relacionamento terminou, mas Caio nunca aceitou completamente o fim. A aproximação entre Helena e Gabriel se tornou um incômodo constante, mesmo que ele tente disfarçar isso com provocações.\n\nQuando surgiu a ideia de viajar para Vale do Remanso, no Paraná, Caio aceitou participar. A viagem parecia uma oportunidade de sair da rotina, rever os amigos e passar alguns dias longe das responsabilidades da universidade. Também sabia que Helena estaria presente, assim como Gabriel e Rafael, o que tornava a viagem potencialmente interessante, ainda que por motivos diferentes.\n\nNa preparação, Caio separou algumas roupas, pegou o celular, a carteira e os fones de ouvido. Durante as conversas no grupo, fez piadas sobre a viagem e provocou alguns dos amigos, como de costume. Quando finalmente encontrou os outros, observou Gabriel organizando as coisas, Rafael conversando com os demais e Helena mantendo certa distância. Caio não comentou nada diretamente, mas percebeu que aquela viagem reuniria pessoas com quem tinha assuntos mal resolvidos. Para ele, alguns dias juntos seriam suficientes para descobrir até onde cada um estava disposto a aguentar."
+}

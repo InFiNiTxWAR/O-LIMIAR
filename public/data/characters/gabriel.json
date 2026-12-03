@@ -1,0 +1,159 @@
+
+{
+  "id": "char_001",
+  "name": "Gabriel Vasconcelos",
+  "nickname": "Gabriel",
+  "age": 21,
+
+  "identity": {
+    "course": "Administração",
+    "university": "USP",
+    "archetype": "O Líder",
+    "role": "Organizador do grupo",
+    "quote": "Se todo mundo estiver bem, então não existe motivo para entrar em pânico.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Gabriel.png"
+  },
+
+  "appearance": {
+    "height": "1,81 m",
+    "body": "Corpo atlético, sem ser excessivamente musculoso.",
+    "hair": "Castanho-escuro, curto e levemente bagunçado.",
+    "eyes": "Castanhos.",
+    "skin": "Clara.",
+    "details": "Sobrancelhas marcadas e sorriso expressivo.",
+    "clothing": "Camisetas lisas, jeans, tênis e relógio."
+  },
+
+  "personality": {
+    "summary": "Carismático, responsável e acostumado a assumir o controle. Costuma organizar o grupo e manter todos unidos. Tem facilidade para conversar, resolver conflitos e transmitir segurança, mas pode se tornar controlador quando sente que as coisas estão saindo do seu alcance.",
+    "traits": [
+      "Comunicativo",
+      "Organizado",
+      "Responsável",
+      "Persuasivo",
+      "Protetor"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 2,
+      "justification": "Existe uma tensão romântica e uma confiança significativa entre os dois."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 0,
+      "justification": "A relação entre os dois ainda é pouco definida."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 3,
+      "justification": "São melhores amigos, com uma ligação de confiança muito forte."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 1,
+      "justification": "Gabriel mantém uma boa relação com Bia."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -1,
+      "justification": "As provocações constantes de Caio causam certo incômodo."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 0,
+      "justification": "A relação entre os dois é pouco definida."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 0,
+      "justification": "A relação entre os dois é pouco definida."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 2,
+      "justification": "Existe uma amizade antiga entre os dois."
+    },
+    {
+      "character": "char_010",
+      "name": "Marina Costa",
+      "value": 1,
+      "justification": "Marina respeita a liderança de Gabriel."
+    }
+  ],
+
+  "attributes": {
+    "for": 1,
+    "car": 3,
+    "agi": 1,
+    "vig": 1,
+    "int": 2,
+    "san": 0,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 18,
+      "maximum": 18
+    },
+    "sanity": {
+      "initial": 5,
+      "maximum": 5
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Liderança",
+    "description": "Gabriel sabe assumir o controle quando o grupo começa a entrar em pânico.",
+    "effect": "Uma vez por cena, quando um aliado estiver em pânico, indeciso ou abalado, Gabriel pode intervir e permitir que esse personagem refaça um teste de Carisma ou Sanidade."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Administração",
+      "description": "+1 em testes de Carisma ao organizar, liderar ou convencer o grupo."
+    },
+    {
+      "name": "Organização",
+      "description": "Uma vez por cena, pode organizar o grupo, permitindo que um aliado repita um teste de Carisma ou Intelecto."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Com mapas, grupo da viagem e localização compartilhada.",
+      "spaces": 1
+    },
+    {
+      "name": "Power bank",
+      "description": "Carregado antes da viagem.",
+      "spaces": 1
+    },
+    {
+      "name": "Kit pessoal",
+      "description": "Carteira, documentos e chaves.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+
+"biography": "IDENTIFICAÇÃO\n\nIdade: 21 anos\nCurso: Administração — USP\nArquétipo: O Líder\nFunção: Organizador do grupo\n\n\"Se todo mundo estiver bem, então não existe motivo para entrar em pânico.\"\n\nHISTÓRIA\n\nGabriel nasceu e cresceu em São Paulo, em uma família de classe média da Zona Oeste. Desde pequeno, sempre foi comunicativo e tinha facilidade para organizar pessoas e assumir responsabilidades. Na escola, era aquele que conhecia todo mundo, organizava passeios e acabava liderando os trabalhos em grupo.\n\nDurante o ensino médio, desenvolveu interesse por negócios, comunicação e liderança. Em 2024, entrou em Administração na USP, onde conheceu boa parte das pessoas que hoje fazem parte de seu círculo de amizades.\n\nRAFAEL\n\nRafael foi uma das primeiras pessoas com quem Gabriel criou uma amizade verdadeira na faculdade. Apesar das diferenças, os dois se tornaram melhores amigos. Gabriel é planejador, enquanto Rafael costuma agir por impulso. Justamente por isso, conseguem se equilibrar. Rafael é uma das poucas pessoas que consegue chamar a atenção de Gabriel sem que ele leve para o lado pessoal.\n\nHELENA\n\nGabriel conheceu Helena através de amigos em comum. A atenção dela aos detalhes e sua maneira de observar as situações sempre chamaram sua atenção. Os dois se aproximaram através de trabalhos, conversas depois das aulas e mensagens durante a madrugada. Existe uma tensão romântica entre eles, embora nenhum dos dois tenha admitido isso abertamente. Gabriel costuma desconversar quando alguém comenta sobre o assunto.\n\nCAIO\n\nDesde o primeiro encontro, Gabriel e Caio desenvolveram uma relação marcada por provocações. Gabriel considera Caio irresponsável, enquanto Caio o enxerga como alguém controlador. As discussões são frequentes, mas raramente duram muito. Apesar dos atritos, existe uma convivência que os dois aprenderam a aceitar.\n\nO RESTO DO GRUPO\n\nCom o tempo, Gabriel acabou se tornando uma espécie de elo entre todos. Conheceu Bia através de Laura, Lucas através da faculdade e Miguel por meio de Helena e Lucas. André já era seu conhecido, enquanto Marina se aproximou principalmente de Helena e Bia.\n\nO grupo nunca foi perfeito. Rafael e Caio frequentemente discutem, Helena e Caio ainda carregam o peso de um relacionamento passado, Lucas e Caio vivem competindo, e Laura e Miguel possuem seus próprios conflitos. Gabriel conhece boa parte dessas tensões, mas prefere não interferir em tudo. Apesar da bagunça, considera aquelas pessoas seus amigos.\n\nA VIAGEM\n\nNo segundo semestre de 2026, com a faculdade, os estágios e os compromissos ocupando cada vez mais o tempo de todos, Gabriel percebeu que o grupo estava se afastando. Para reunir os amigos novamente, surgiu a ideia de uma viagem de alguns dias para Vale do Remanso, no Paraná.\n\nGabriel assumiu a organização. Criou o grupo da viagem, montou uma planilha, calculou os gastos, dividiu as despesas, organizou os horários e conferiu as rotas. Até preparou uma localização compartilhada para todos.\n\nCaio reclamou que aquilo parecia uma operação militar, mas Gabriel não deu muita importância. Queria apenas garantir que ninguém tivesse problemas durante o passeio.\n\nNA VÉSPERA\n\nNa noite anterior à viagem, Gabriel passou algum tempo conferindo a previsão do tempo, o endereço e a rota. Enquanto isso, o grupo discutia no celular sobre o que levar. As provocações e conversas inúteis fizeram Gabriel rir. Era exatamente o tipo de viagem que esperava ter.\n\nAntes de dormir, recebeu uma mensagem de Helena perguntando se ele realmente havia conferido tudo. Gabriel respondeu que sim. Ela o chamou de mentiroso, e ele pediu que confiasse nele. A resposta dela foi simples: \"Eu confio.\"\n\nO DIA DA VIAGEM\n\nGabriel acordou antes do despertador, tomou banho e colocou suas coisas no carro. Conferiu a mochila, os carregadores, o power bank, os documentos, a carteira, as chaves e o celular.\n\nAntes de sair, sua mãe pediu que avisasse quando chegasse e dirigisse com cuidado. Gabriel prometeu que faria isso.\n\nPouco depois, o grupo começou a mandar mensagens. Rafael estava chegando, Bia perguntou sobre comida, Caio fez uma de suas brincadeiras e Lucas respondeu com outra provocação.\n\nGabriel riu, entrou no carro e conectou o celular ao painel. Antes de ligar o motor, abriu o mapa mais uma vez.\n\nSão Paulo até Vale do Remanso, Paraná.\n\nTudo estava organizado. Pelo menos era o que ele acreditava.\n\nGabriel ligou o carro.\n\nA viagem havia começado."
+}

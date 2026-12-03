@@ -1,0 +1,158 @@
+
+{
+  "id": "char_010",
+  "name": "Marina Costa",
+  "nickname": "Marina",
+  "age": 18,
+
+  "identity": {
+    "course": "Medicina",
+    "university": "USP",
+    "archetype": "A Sobrevivente",
+    "role": "Primeiros Socorros / Racionalidade",
+    "quote": "Calma. Primeiro a gente entende o que aconteceu. Depois decide o que fazer.",
+    "origin": "São Paulo - SP"
+  },
+
+  "images": {
+    "token": "/assets/characters/Marina.png"
+  },
+
+  "appearance": {
+    "height": "1,62 m",
+    "body": "Corpo pequeno e aparência jovem, frequentemente parecendo ainda mais nova que seus 18 anos.",
+    "hair": "Cabelos pretos, lisos e longos, geralmente presos em um rabo de cavalo ou coque quando está estudando.",
+    "eyes": "Castanho-escuros.",
+    "skin": "Morena-clara.",
+    "features": "Rosto delicado e expressão normalmente séria e concentrada.",
+    "style": "Estilo discreto e confortável, com roupas práticas para a rotina universitária."
+  },
+
+  "personality": {
+    "summary": "Marina é a mais jovem do grupo, mas quase nunca age como tal. Responsável, determinada e organizada, costuma ser uma das primeiras pessoas a tentar resolver um problema quando todos começam a entrar em pânico. Gosta de saber que existe algo que pode fazer quando alguém precisa de ajuda. Precisa sentir que existe alguma coisa sob controle. Quando percebe que não existe, sua tranquilidade começa a desaparecer. Seu maior medo é não conseguir fazer nada.",
+    "traits": [
+      "Responsável",
+      "Determinada",
+      "Organizada",
+      "Cuidadosa",
+      "Racional"
+    ]
+  },
+
+  "relationships": [
+    {
+      "character": "char_001",
+      "name": "Gabriel Vasconcelos",
+      "value": 1,
+      "justification": "Marina respeita a liderança de Gabriel e confia na capacidade dele de assumir responsabilidades pelo grupo."
+    },
+    {
+      "character": "char_002",
+      "name": "Helena Almeida",
+      "value": 2,
+      "justification": "Amizade próxima. Helena foi uma das primeiras pessoas de quem Marina se aproximou na USP. As duas conversam sobre faculdade, relacionamentos e inseguranças."
+    },
+    {
+      "character": "char_003",
+      "name": "Lucas Ferraz",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_004",
+      "name": "Rafael Martins",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_005",
+      "name": "Beatriz Nogueira",
+      "value": 2,
+      "justification": "Amizade próxima. As duas gostam de observar as pessoas, embora Bia procure descobrir segredos enquanto Marina prefere entender comportamentos."
+    },
+    {
+      "character": "char_006",
+      "name": "Caio Mendes",
+      "value": -2,
+      "justification": "Marina desaprova as provocações constantes de Caio e a maneira como ele trata algumas pessoas, principalmente Helena."
+    },
+    {
+      "character": "char_007",
+      "name": "Miguel Azevedo",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_008",
+      "name": "Laura Campos",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    },
+    {
+      "character": "char_009",
+      "name": "André Vieira",
+      "value": 0,
+      "justification": "Relação pouco definida."
+    }
+  ],
+
+  "attributes": {
+    "for": 0,
+    "car": 1,
+    "agi": 1,
+    "vig": 2,
+    "int": 3,
+    "san": 1,
+    "total": 8
+  },
+
+  "resources": {
+    "health": {
+      "initial": 28,
+      "maximum": 28
+    },
+    "sanity": {
+      "initial": 10,
+      "maximum": 10
+    }
+  },
+
+  "exclusiveAbility": {
+    "name": "Primeiros Socorros",
+    "description": "Marina possui conhecimentos de primeiros socorros e consegue prestar atendimento básico a personagens feridos.",
+    "effect": "Pode tratar um personagem ferido utilizando materiais apropriados para recuperar 10 PV. A possibilidade de recuperação depende dos materiais disponíveis e da gravidade do ferimento."
+  },
+
+  "areaBuffs": [
+    {
+      "name": "Medicina",
+      "description": "+2 em testes relacionados a primeiros socorros, ferimentos e anatomia."
+    },
+    {
+      "name": "Estabilização",
+      "description": "Pode gastar uma ação para estabilizar imediatamente um personagem incapacitado, impedindo que seu estado piore."
+    }
+  ],
+
+  "inventory": [
+    {
+      "name": "Celular",
+      "description": "Aparelho pessoal utilizado para comunicação e outras necessidades durante a viagem.",
+      "spaces": 1
+    },
+    {
+      "name": "Bolsa de primeiros socorros",
+      "description": "Pequena bolsa contendo curativos, gaze, antisséptico e materiais básicos para atendimento.",
+      "spaces": 1
+    },
+    {
+      "name": "Remédios básicos",
+      "description": "Medicamentos de uso comum que Marina levou para a viagem.",
+      "spaces": 1
+    }
+  ],
+
+  "conditions": [],
+
+  "biography": "Marina cresceu em São Paulo sendo constantemente lembrada de que era a mais nova. Na escola, os professores diziam que era responsável demais para a idade. Em casa, os pais diziam que precisava aproveitar mais a adolescência. Marina nunca concordou completamente com nenhum dos dois. Sempre gostou de ter responsabilidades, organizar coisas, ajudar pessoas e sentir que era útil.\n\nFoi por isso que decidiu estudar Medicina. Entrou na USP em 2026, sendo uma das mais jovens do grupo. A faculdade rapidamente mostrou que ainda tinha muito a aprender: anatomia, biologia, plantões, horas de estudo e cansaço. Mesmo assim, continuou. Gostava da ideia de que, algum dia, poderia realmente salvar alguém.\n\nHelena foi uma das primeiras pessoas de quem Marina se aproximou. A diferença de idade não impediu a amizade. Helena acabou assumindo naturalmente uma posição de pessoa em quem Marina confiava. As duas conversavam sobre faculdade, relacionamentos, inseguranças e sobre o grupo. Marina também era uma das poucas pessoas que percebia quando Helena estava pensando demais em alguma coisa.\n\nBia também se aproximou bastante dela. As duas descobriram que gostavam de observar as pessoas. A diferença era que Bia queria descobrir os segredos, enquanto Marina queria entender o comportamento. Mesmo assim, funcionavam bem juntas. Bia tinha o hábito de fotografar Marina sem avisar, algo que sempre a fazia reclamar, embora nunca ficasse realmente brava.\n\nGabriel era alguém que Marina respeitava. Ele era organizado e parecia saber como manter o grupo funcionando. Quando havia alguma decisão a tomar, Marina normalmente ouvia o que ele tinha a dizer, pois confiava na capacidade dele de assumir responsabilidades.\n\nCaio era outra história. Marina não gostava da maneira como ele tratava algumas pessoas. As provocações constantes e as piadas fora de hora a incomodavam, principalmente quando envolviam Helena. Certa vez, depois de uma provocação, Marina simplesmente disse que ele não precisava transformar tudo em piada. Caio passou a provocá-la menos depois disso.\n\nQuando Gabriel anunciou a viagem para Vale do Remanso, Marina hesitou. Era uma chácara longe de São Paulo, com pouco acesso a hospitais e uma estrada de terra. Imediatamente começou a pensar em tudo que poderia dar errado. Gabriel percebeu que ela estava pensando em levar uma maleta médica. Marina acabou levando apenas o necessário. Ou quase.\n\nNa noite anterior, organizou cuidadosamente a mochila: roupas, documentos, carregador, remédios básicos, uma pequena bolsa de primeiros socorros e celular. Tudo no lugar. Helena brincou perguntando se ela havia levado metade de uma farmácia. Marina respondeu que não, apenas uma pequena parte.\n\nNa manhã seguinte, recebeu mensagens de Gabriel confirmando o horário, Bia perguntando quem já havia chegado, Caio fazendo piadas, Rafael reclamando e André avisando que tinha acabado de chegar dos Estados Unidos. Quando chegou ao ponto de encontro, Helena foi uma das primeiras a abraçá-la. Bia perguntou se havia trazido o kit de primeiros socorros, e Marina acabou admitindo que sim.\n\nEla olhou para o grupo. Rafael e Laura estavam juntos, Lucas conversava com André, Miguel estava mais afastado, Caio fazia alguma piada, Bia estava com a câmera e Helena estava próxima de Gabriel. Apesar das diferenças, aquelas pessoas tinham acabado formando um grupo. Marina não conhecia todos profundamente, mas gostava deles e queria acreditar que aquela viagem seria apenas uma lembrança boa.\n\nQuando os carros ficaram prontos, Marina ajustou a mochila nas costas e olhou para os amigos. Por algum motivo, sentiu uma pequena ansiedade, uma sensação inexplicável de que alguma coisa poderia dar errado. Respirou fundo e caminhou até o carro.\n\nEla estava preparada para cuidar de alguém. Só ainda não sabia que, naquela viagem, talvez não houvesse como cuidar de todo mundo."
+}
